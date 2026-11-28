@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 29/11/2026 04:01:30
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $605.88 | +1.11% | Stable 🟢 |
+| Military | **RTX** | $198.48 | +1.17% | Stable 🟢 |
+| Military | **NOC** | $561.47 | +1.02% | Stable 🟢 |
+| Energy | **XOM** | $160.18 | +1.33% | Stable 🟢 |
+| Energy | **CVX** | $212.45 | +0.71% | Stable 🟢 |
+| Energy | **COP** | $136.80 | +1.32% | Stable 🟢 |
+| Tech | **TSLA** | $400.00 | +5.22% | Stable 🟢 |
+| Tech | **AAPL** | $358.54 | +0.83% | Stable 🟢 |
+| Tech | **MSFT** | $492.85 | +0.60% | Stable 🟢 |
+| Tech | **GOOGL** | $274.96 | +0.68% | Stable 🟢 |
+| Tech | **NVDA** | $150.49 | +0.80% | Stable 🟢 |
+| Finance | **JPM** | $322.96 | +1.96% | Stable 🟢 |
+| Finance | **BAC** | $49.07 | +1.09% | Stable 🟢 |
+| Finance | **GS** | $812.87 | +1.48% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,639.60 | +2.94% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.17 | +7.78% | Stable 🟢 |
+| Precious Metals | **GOLD** | $40.20 | +3.47% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your concise, actionable report:
+
+1.  **Market Trend**: Money is heavily flowing into Precious Metals, led by a significant surge in Silver (SI=F), indicating strong demand for inflation hedges or safe-haven assets. Broad market sentiment is generally positive across Finance and specific high-momentum Tech names.
+2.  **Key Tickers to Watch**: **SI=F (Silver Futures)** exhibited an exceptional +7.78% gain, signaling strong bullish conviction and potential for further upward momentum. **TSLA**'s notable +5.22% jump suggests renewed investor interest and warrants close monitoring for sustained strength.
+3.  **Actionable Strategy**: Accumulate positions in the robust Precious Metals sector for continued upside, but consider setting tight trailing stop-losses for SI=F given its large single-day move. For TSLA, observe for confirmation of sustained momentum before initiating new long positions, or "Wait & Watch" for a clearer entry point after such a strong spike.
+----------------------------------------
+
 ### 📊 USA Market Update - 29/11/2026 03:01:30
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1030,3 @@ Here is an analysis of the provided market data:
 
 
 ---
-### AI Financial Advisor:
-
-Here's your market analysis:
-
-1.  **Market Trend**: Capital is clearly shifting towards defensive sectors like Military and significantly into Precious Metals, indicating a strong risk-off sentiment as funds exit Tech and Finance.
-2.  **Key Tickers to Watch**: XOM is technically flagged as 'Oversale' after a minor dip, potentially signaling a short-term buying opportunity or bottoming out. Concurrently, Silver futures (SI=F) experienced an exceptional +10.38% surge, warranting close attention for potential profit-taking or further momentum.
-3.  **Actionable Strategy**: Given the risk-off environment, accumulate in military stocks on minor pullbacks and consider taking partial profit on the significant Precious Metals rally. For XOM, 'Wait & Watch' for a confirmed rebound, and for Tech, maintain a 'Stop Loss' or avoid new long positions for now.
-----------------------------------------
-
-### 📊 USA Market Update - 27/11/2026 18:01:35
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $599.24 | +2.15% | Stable 🟢 |
-| Military | **RTX** | $196.19 | +0.44% | Stable 🟢 |
-| Military | **NOC** | $555.79 | +0.90% | Stable 🟢 |
-| Energy | **XOM** | $158.08 | -0.09% | ✅ Oversale 🔴 |
-| Energy | **CVX** | $210.95 | +1.06% | Stable 🟢 |
-| Energy | **COP** | $135.02 | +0.28% | Stable 🟢 |
-| Tech | **TSLA** | $380.14 | -1.18% | Stable 🔴 |
-| Tech | **AAPL** | $355.58 | +0.43% | Stable 🟢 |
-| Tech | **MSFT** | $489.93 | -1.25% | Stable 🔴 |
-| Tech | **GOOGL** | $273.10 | -2.13% | Stable 🔴 |
-| Tech | **NVDA** | $149.30 | -3.91% | Stable 🔴 |
-| Finance | **JPM** | $316.74 | -0.11% | Stable 🔴 |
-| Finance | **BAC** | $48.54 | -0.04% | Stable 🔴 |
-| Finance | **GS** | $801.03 | -0.62% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,705.80 | +4.81% | Stable 🟢 |
-| Precious Metals | **SI=F** | $44.59 | +11.33% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.85 | +5.11% | Stable 🟢 |
-
-
-*(AI Error 503: {
