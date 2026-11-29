@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 29/11/2026 11:01:37
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $605.88 | +1.11% | Stable 🟢 |
+| Military | **RTX** | $198.48 | +1.17% | Stable 🟢 |
+| Military | **NOC** | $561.47 | +1.02% | Stable 🟢 |
+| Energy | **XOM** | $160.18 | +1.33% | Stable 🟢 |
+| Energy | **CVX** | $212.45 | +0.71% | Stable 🟢 |
+| Energy | **COP** | $136.80 | +1.32% | Stable 🟢 |
+| Tech | **TSLA** | $400.00 | +5.22% | Stable 🟢 |
+| Tech | **AAPL** | $358.54 | +0.83% | Stable 🟢 |
+| Tech | **MSFT** | $492.85 | +0.60% | Stable 🟢 |
+| Tech | **GOOGL** | $274.96 | +0.68% | Stable 🟢 |
+| Tech | **NVDA** | $150.49 | +0.80% | Stable 🟢 |
+| Finance | **JPM** | $322.96 | +1.96% | Stable 🟢 |
+| Finance | **BAC** | $49.07 | +1.09% | Stable 🟢 |
+| Finance | **GS** | $812.87 | +1.48% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,639.60 | +2.94% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.17 | +7.78% | Stable 🟢 |
+| Precious Metals | **GOLD** | $40.20 | +3.47% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your market report:
+
+1.  **Market Trend**: Funds are broadly flowing into all observed sectors, indicating strong overall market positive sentiment, most notably in Precious Metals, which are seeing significant upward pressure, and the Financial sector. This concurrent strength in both safe-haven assets and growth sectors suggests a complex market dynamic possibly driven by inflation hedges alongside growth optimism.
+2.  **Key Tickers to Watch**: **SI=F (Silver Futures)** experienced an exceptional +7.78% surge, indicating extreme short-term demand or a potentially overbought condition requiring close monitoring. **TSLA** also showcased strong momentum with a +5.22% jump, suggesting robust investor confidence or a recent catalyst.
+3.  **Actionable Strategy**: For short-term positions in **SI=F** and other Precious Metals, consider taking partial profits given the rapid ascent and ensure protective stop-loss orders are in place. For **TSLA**, existing holders may continue to ride the momentum with trailing stops, while new investors might "Wait & Watch" for a more favorable entry point after this significant daily gain.
+----------------------------------------
+
 ### 📊 USA Market Update - 29/11/2026 10:01:35
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1030,3 @@ Here is your concise market report:
 | Finance | **BAC** | $49.07 | +1.09% | Stable 🟢 |
 | Finance | **GS** | $812.87 | +1.48% | Stable 🟢 |
 | Precious Metals | **GC=F** | $3,668.50 | +3.75% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.70 | +9.11% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.20 | +3.47% | Stable 🟢 |
-
-
-*(Connection Error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15))*
-
-----------------------------------------
-
-### 📊 USA Market Update - 28/11/2026 01:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $606.16 | +1.15% | Stable 🟢 |
-| Military | **RTX** | $198.47 | +1.16% | Stable 🟢 |
-| Military | **NOC** | $561.38 | +1.01% | Stable 🟢 |
-| Energy | **XOM** | $160.42 | +1.48% | Stable 🟢 |
-| Energy | **CVX** | $212.65 | +0.81% | Stable 🟢 |
-| Energy | **COP** | $136.84 | +1.35% | Stable 🟢 |
-| Tech | **TSLA** | $400.00 | +5.22% | Stable 🟢 |
-| Tech | **AAPL** | $358.54 | +0.83% | Stable 🟢 |
-| Tech | **MSFT** | $492.85 | +0.60% | Stable 🟢 |
-| Tech | **GOOGL** | $274.96 | +0.68% | Stable 🟢 |
-| Tech | **NVDA** | $150.49 | +0.80% | Stable 🟢 |
-| Finance | **JPM** | $323.31 | +2.07% | Stable 🟢 |
-| Finance | **BAC** | $49.13 | +1.22% | Stable 🟢 |
-| Finance | **GS** | $813.20 | +1.52% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,662.80 | +3.59% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.54 | +8.72% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.33 | +3.82% | Stable 🟢 |
-
-
-*(Connection Error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15))*
-
