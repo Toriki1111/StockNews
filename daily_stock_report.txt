@@ -1,3 +1,36 @@
+### 📊 USA Market Update - 01/12/2026 01:01:30
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $605.89 | +0.00% | Stable 🟢 |
+| Military | **RTX** | $198.74 | +0.13% | Stable 🟢 |
+| Military | **NOC** | $558.16 | -0.59% | Stable 🔴 |
+| Energy | **XOM** | $162.74 | +1.60% | Stable 🟢 |
+| Energy | **CVX** | $213.32 | +0.41% | Stable 🟢 |
+| Energy | **COP** | $138.69 | +1.38% | Stable 🟢 |
+| Tech | **TSLA** | $412.44 | +3.11% | Stable 🟢 |
+| Tech | **AAPL** | $354.66 | -1.08% | Stable 🔴 |
+| Tech | **MSFT** | $491.40 | -0.29% | Stable 🔴 |
+| Tech | **GOOGL** | $291.91 | +6.16% | Stable 🟢 |
+| Tech | **NVDA** | $151.65 | +0.77% | Stable 🟢 |
+| Finance | **JPM** | $324.88 | +0.59% | Stable 🟢 |
+| Finance | **BAC** | $48.97 | -0.20% | Stable 🔴 |
+| Finance | **GS** | $831.72 | +2.32% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,666.20 | +0.73% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.46 | +0.67% | Stable 🟢 |
+| Precious Metals | **GOLD** | $39.85 | -0.88% | Stable 🔴 |
+
+
+*(AI Error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+)*
+
+----------------------------------------
+
 ### 📊 USA Market Update - 01/12/2026 00:01:36
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,37 +1031,3 @@ Here is your market update:
 ### 📊 USA Market Update - 29/11/2026 16:01:33
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $605.88 | +1.11% | Stable 🟢 |
-| Military | **RTX** | $198.48 | +1.17% | Stable 🟢 |
-| Military | **NOC** | $561.47 | +1.02% | Stable 🟢 |
-| Energy | **XOM** | $160.18 | +1.33% | Stable 🟢 |
-| Energy | **CVX** | $212.45 | +0.71% | Stable 🟢 |
-| Energy | **COP** | $136.80 | +1.32% | Stable 🟢 |
-| Tech | **TSLA** | $400.00 | +5.22% | Stable 🟢 |
-| Tech | **AAPL** | $358.54 | +0.83% | Stable 🟢 |
-| Tech | **MSFT** | $492.85 | +0.60% | Stable 🟢 |
-| Tech | **GOOGL** | $274.96 | +0.68% | Stable 🟢 |
-| Tech | **NVDA** | $150.49 | +0.80% | Stable 🟢 |
-| Finance | **JPM** | $322.96 | +1.96% | Stable 🟢 |
-| Finance | **BAC** | $49.07 | +1.09% | Stable 🟢 |
-| Finance | **GS** | $812.87 | +1.48% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,668.50 | +3.75% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.70 | +9.11% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.20 | +3.47% | Stable 🟢 |
-
-
-*(Connection Error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15))*
-
-----------------------------------------
-
-### 📊 USA Market Update - 29/11/2026 15:01:27
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $605.88 | +1.11% | Stable 🟢 |
-| Military | **RTX** | $198.48 | +1.17% | Stable 🟢 |
-| Military | **NOC** | $561.47 | +1.02% | Stable 🟢 |
-| Energy | **XOM** | $160.18 | +1.33% | Stable 🟢 |
-| Energy | **CVX** | $212.45 | +0.71% | Stable 🟢 |
-| Energy | **COP** | $136.80 | +1.32% | Stable 🟢 |
-| Tech | **TSLA** | $400.00 | +5.22% | Stable 🟢 |
-| Tech | **AAPL** | $358.54 | +0.83% | Stable 🟢 |
