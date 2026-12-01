@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 01/12/2026 10:01:31
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $610.65 | +0.79% | Stable 🟢 |
+| Military | **RTX** | $199.02 | +0.27% | Stable 🟢 |
+| Military | **NOC** | $558.59 | -0.51% | Stable 🔴 |
+| Energy | **XOM** | $161.50 | +0.82% | Stable 🟢 |
+| Energy | **CVX** | $211.99 | -0.22% | Stable 🔴 |
+| Energy | **COP** | $138.48 | +1.23% | Stable 🟢 |
+| Tech | **TSLA** | $413.73 | +3.43% | Stable 🟢 |
+| Tech | **AAPL** | $354.00 | -1.27% | Stable 🔴 |
+| Tech | **MSFT** | $487.20 | -1.15% | Stable 🔴 |
+| Tech | **GOOGL** | $295.16 | +7.35% | Stable 🟢 |
+| Tech | **NVDA** | $152.55 | +1.37% | Stable 🟢 |
+| Finance | **JPM** | $322.31 | -0.20% | Stable 🔴 |
+| Finance | **BAC** | $48.64 | -0.88% | Stable 🔴 |
+| Finance | **GS** | $830.53 | +2.17% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,649.60 | -0.44% | Stable 🔴 |
+| Precious Metals | **SI=F** | $43.60 | +1.60% | Stable 🟢 |
+| Precious Metals | **GOLD** | $39.48 | -1.79% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your market analysis:
+
+*   **Market Trend**: Capital is heavily flowing into select Technology names, with GOOGL and TSLA experiencing significant rallies, indicating strong bullish sentiment in specific growth areas. Energy also shows mixed but overall positive momentum, while Finance and Precious Metals are more divergent.
+*   **Key Tickers to Watch**: GOOGL's exceptional +7.35% surge suggests a major breakout or strong positive catalyst, potentially indicating an overbought condition in the very short term. Conversely, GOLD's -1.79% drop highlights weakening demand for safe-haven assets amidst shifting risk appetites.
+*   **Actionable Strategy**: For GOOGL, consider *taking partial profits* if holding or *waiting for a healthy pullback* for new entries due to its rapid ascent. Maintain a *Wait & Watch* stance on other mixed sectors, prioritizing capital preservation and selective accumulation in fundamentally strong names.
+----------------------------------------
+
 ### 📊 USA Market Update - 01/12/2026 09:01:29
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1030,3 @@ Here is your market update:
 ### 📊 USA Market Update - 30/11/2026 01:01:25
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $605.88 | +1.11% | Stable 🟢 |
-| Military | **RTX** | $198.48 | +1.17% | Stable 🟢 |
-| Military | **NOC** | $561.47 | +1.02% | Stable 🟢 |
-| Energy | **XOM** | $160.18 | +1.33% | Stable 🟢 |
-| Energy | **CVX** | $212.45 | +0.71% | Stable 🟢 |
-| Energy | **COP** | $136.80 | +1.32% | Stable 🟢 |
-| Tech | **TSLA** | $400.00 | +5.22% | Stable 🟢 |
-| Tech | **AAPL** | $358.54 | +0.83% | Stable 🟢 |
-| Tech | **MSFT** | $492.85 | +0.60% | Stable 🟢 |
-| Tech | **GOOGL** | $274.96 | +0.68% | Stable 🟢 |
-| Tech | **NVDA** | $150.49 | +0.80% | Stable 🟢 |
-| Finance | **JPM** | $322.96 | +1.96% | Stable 🟢 |
-| Finance | **BAC** | $49.07 | +1.09% | Stable 🟢 |
-| Finance | **GS** | $812.87 | +1.48% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,668.50 | +3.75% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.70 | +9.11% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.20 | +3.47% | Stable 🟢 |
-
-
-*(AI Error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-)*
-
-----------------------------------------
-
-### 📊 USA Market Update - 30/11/2026 00:01:34
-
