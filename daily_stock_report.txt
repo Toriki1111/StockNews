@@ -1,3 +1,36 @@
+### 📊 USA Market Update - 02/12/2026 07:01:30
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $599.25 | -1.87% | Stable 🔴 |
+| Military | **RTX** | $200.21 | +0.60% | Stable 🟢 |
+| Military | **NOC** | $554.95 | -0.65% | Stable 🔴 |
+| Energy | **XOM** | $162.11 | +0.38% | Stable 🟢 |
+| Energy | **CVX** | $213.61 | +0.76% | Stable 🟢 |
+| Energy | **COP** | $140.00 | +1.10% | Stable 🟢 |
+| Tech | **TSLA** | $424.46 | +2.59% | Stable 🟢 |
+| Tech | **AAPL** | $351.19 | -0.79% | Stable 🔴 |
+| Tech | **MSFT** | $475.46 | -2.41% | Stable 🔴 |
+| Tech | **GOOGL** | $299.98 | +1.63% | Stable 🟢 |
+| Tech | **NVDA** | $156.67 | +2.70% | Stable 🟢 |
+| Finance | **JPM** | $324.11 | +0.56% | Stable 🟢 |
+| Finance | **BAC** | $48.70 | +0.12% | Stable 🟢 |
+| Finance | **GS** | $849.02 | +2.23% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,622.70 | -1.18% | Stable 🔴 |
+| Precious Metals | **SI=F** | $43.21 | +0.67% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.32 | -2.94% | Stable 🔴 |
+
+
+*(AI Error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+)*
+
+----------------------------------------
+
 ### 📊 USA Market Update - 02/12/2026 06:01:34
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -996,37 +1029,5 @@ Here's an analysis of the provided market data:
 1.  **Market Trend**: Money is notably flowing into the Energy sector (XOM, COP, CVX) and certain Technology names (GOOGL, TSLA) and Finance (GS). Conversely, there's a clear exit from the Military sector, with all tickers showing declines, and mixed performance within other Tech and Finance components, specifically outflows from AAPL, NVDA, and BAC.
 2.  **Key Tickers to Watch**: **GOOGL** showed a significant +4.96% surge, indicating strong bullish sentiment and potential short-term overbought conditions that warrant close monitoring. Additionally, **GOLD** experienced a notable -1.90% drop, diverging from the positive movement in gold futures (GC=F), suggesting specific weakness in physical gold or related instruments.
 3.  **Actionable Strategy**: Accumulate positions in the strong-performing Energy sector (e.g., COP, XOM) on any pullbacks. For GOOGL, consider taking partial profits after its substantial surge, or adopt a "Wait & Watch" approach to observe for consolidation before initiating new long positions.
-----------------------------------------
-
-### 📊 USA Market Update - 30/11/2026 22:01:37
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $606.61 | +0.12% | Stable 🟢 |
-| Military | **RTX** | $197.76 | -0.36% | Stable 🔴 |
-| Military | **NOC** | $559.88 | -0.28% | Stable 🔴 |
-| Energy | **XOM** | $162.85 | +1.66% | Stable 🟢 |
-| Energy | **CVX** | $213.87 | +0.67% | Stable 🟢 |
-| Energy | **COP** | $139.51 | +1.98% | Stable 🟢 |
-| Tech | **TSLA** | $408.31 | +2.08% | Stable 🟢 |
-| Tech | **AAPL** | $357.36 | -0.33% | Stable 🔴 |
-| Tech | **MSFT** | $494.70 | +0.38% | Stable 🟢 |
-| Tech | **GOOGL** | $283.08 | +2.95% | Stable 🟢 |
-| Tech | **NVDA** | $148.78 | -1.14% | Stable 🔴 |
-| Finance | **JPM** | $326.42 | +1.07% | Stable 🟢 |
-| Finance | **BAC** | $48.92 | -0.31% | Stable 🔴 |
-| Finance | **GS** | $832.86 | +2.46% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,652.20 | +0.35% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.14 | -0.06% | Stable 🔴 |
-| Precious Metals | **GOLD** | $39.93 | -0.67% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-Here is an analysis of the provided market data:
-
-*   **Market Trend**: Capital is clearly flowing into the Energy and select Technology (notably GOOGL, TSLA) and Finance sectors, which exhibited strong positive momentum. The Military sector showed mixed to slightly negative performance, while Precious Metals were also mixed, with gold futures gaining despite a related equity dipping.
-*   **Key Tickers to Watch**: **GOOGL (+2.95%)** stands out with exceptional strength, indicating robust investor confidence. Conversely, **NVDA (-1.14%)** merits close monitoring as its notable decline amidst broader tech gains could signal profit-taking or specific underlying concerns.
-*   **Actionable Strategy**: Accumulate positions in the Energy and strong Finance sectors on any immediate market pullbacks, capitalizing on their current momentum. For Technology, maintain a "Wait & Watch" approach for NVDA to assess its stability, while monitoring GOOGL for continued strength or potential profit-taking signals.
 ----------------------------------------
 
