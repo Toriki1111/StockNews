@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 02/12/2026 12:01:28
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $599.25 | -1.87% | Stable 🔴 |
+| Military | **RTX** | $200.21 | +0.60% | Stable 🟢 |
+| Military | **NOC** | $554.95 | -0.65% | Stable 🔴 |
+| Energy | **XOM** | $162.11 | +0.38% | Stable 🟢 |
+| Energy | **CVX** | $213.61 | +0.76% | Stable 🟢 |
+| Energy | **COP** | $140.00 | +1.10% | Stable 🟢 |
+| Tech | **TSLA** | $424.46 | +2.59% | Stable 🟢 |
+| Tech | **AAPL** | $351.19 | -0.79% | Stable 🔴 |
+| Tech | **MSFT** | $475.46 | -2.41% | Stable 🔴 |
+| Tech | **GOOGL** | $299.98 | +1.63% | Stable 🟢 |
+| Tech | **NVDA** | $156.67 | +2.70% | Stable 🟢 |
+| Finance | **JPM** | $324.11 | +0.56% | Stable 🟢 |
+| Finance | **BAC** | $48.70 | +0.12% | Stable 🟢 |
+| Finance | **GS** | $849.02 | +2.23% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,627.70 | -1.04% | Stable 🔴 |
+| Precious Metals | **SI=F** | $42.80 | -0.28% | Stable 🔴 |
+| Precious Metals | **GOLD** | $38.32 | -2.94% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating out of defensive havens—evidenced by broad declines in precious metals and mega-cap tech like Microsoft—and flowing into growth tech, select energy, and financials.
+2. **Key Tickers to Watch**: NVDA (+2.70%) and TSLA (+2.59%) are showing strong upward momentum and sustained buying pressure, making them prime candidates for continuation plays. Conversely, GOLD (-2.94%) is experiencing a sharp pullback, signaling short-term profit-taking in the precious metals space.
+3. **Actionable Strategy**: Accumulate strength in leading momentum tech (NVDA, TSLA) on minor intraday dips, while maintaining a cautious, wait-and-watch approach on precious metals until stabilization is confirmed.
+----------------------------------------
+
 ### 📊 USA Market Update - 02/12/2026 11:01:27
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is the market analysis report:
 | Tech | **AAPL** | $355.27 | -0.91% | Stable 🔴 |
 | Tech | **MSFT** | $488.17 | -0.95% | Stable 🔴 |
 | Tech | **GOOGL** | $292.43 | +6.35% | Stable 🟢 |
-| Tech | **NVDA** | $150.78 | +0.19% | Stable 🟢 |
-| Finance | **JPM** | $324.85 | +0.59% | Stable 🟢 |
-| Finance | **BAC** | $48.88 | -0.39% | Stable 🔴 |
-| Finance | **GS** | $830.53 | +2.17% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,658.70 | +0.52% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.30 | +0.31% | Stable 🟢 |
-| Precious Metals | **GOLD** | $39.69 | -1.28% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-Here is an analysis of your USA market data:
-
-1.  **Market Trend**: Capital is flowing strongly into select Tech giants (GOOGL, TSLA) and the Energy sector, with notable gains in key oil producers. Conversely, established tech players like Apple and Microsoft, alongside a specific gold equity, experienced moderate outflows.
-2.  **Key Tickers to Watch**: **GOOGL** is a key ticker to watch with a significant +6.35% surge, indicating robust positive sentiment and potential overbought conditions. Conversely, **GOLD** equity's -1.28% decline warrants attention, potentially signaling profit-taking or a shift away from physical gold investments.
-3.  **Actionable Strategy**: Consider taking partial profits on GOOGL after its substantial rally, and for strong Energy sector holdings, maintain positions while monitoring for potential entry points on minor pullbacks. For underperforming assets like GOLD equity, a "Wait & Watch" approach is advised to assess stabilization before any further action.
-----------------------------------------
-
-### 📊 USA Market Update - 01/12/2026 02:01:41
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $605.10 | -0.13% | Stable 🔴 |
-| Military | **RTX** | $197.88 | -0.30% | Stable 🔴 |
-| Military | **NOC** | $557.49 | -0.71% | Stable 🔴 |
-| Energy | **XOM** | $162.65 | +1.55% | Stable 🟢 |
-| Energy | **CVX** | $213.37 | +0.43% | Stable 🟢 |
-| Energy | **COP** | $138.71 | +1.40% | Stable 🟢 |
-| Tech | **TSLA** | $412.94 | +3.24% | Stable 🟢 |
-| Tech | **AAPL** | $355.30 | -0.90% | Stable 🔴 |
