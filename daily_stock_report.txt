@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 02/12/2026 16:01:35
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $599.25 | -1.87% | Stable 🔴 |
+| Military | **RTX** | $200.21 | +0.60% | Stable 🟢 |
+| Military | **NOC** | $554.95 | -0.65% | Stable 🔴 |
+| Energy | **XOM** | $162.11 | +0.38% | Stable 🟢 |
+| Energy | **CVX** | $213.61 | +0.76% | Stable 🟢 |
+| Energy | **COP** | $140.00 | +1.10% | Stable 🟢 |
+| Tech | **TSLA** | $424.46 | +2.59% | Stable 🟢 |
+| Tech | **AAPL** | $351.19 | -0.79% | Stable 🔴 |
+| Tech | **MSFT** | $475.46 | -2.41% | Stable 🔴 |
+| Tech | **GOOGL** | $299.98 | +1.63% | Stable 🟢 |
+| Tech | **NVDA** | $156.67 | +2.70% | Stable 🟢 |
+| Finance | **JPM** | $324.11 | +0.56% | Stable 🟢 |
+| Finance | **BAC** | $48.70 | +0.12% | Stable 🟢 |
+| Finance | **GS** | $849.02 | +2.23% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,644.10 | +0.45% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.82 | +2.39% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.32 | -2.94% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating selectively into high-beta Tech (NVDA, TSLA) and defensive Energy/Finance while retreating from mega-cap software (MSFT) and select Aerospace names. 
+2. **Key Tickers to Watch**: NVDA shows strong momentum surging +2.70%, whereas MSFT displays notable weakness dropping -2.41%, signaling diverging performance within the tech sector. 
+3. **Actionable Strategy**: Accumulate relative strength in high-momentum growth and commodities while maintaining strict stop losses on lagging mega-cap tech assets.
+----------------------------------------
+
 ### 📊 USA Market Update - 02/12/2026 15:01:29
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1028,3 @@ Here is your concise, actionable market report:
 | Military | **LMT** | $610.65 | +0.79% | Stable 🟢 |
 | Military | **RTX** | $199.02 | +0.27% | Stable 🟢 |
 | Military | **NOC** | $558.59 | -0.51% | Stable 🔴 |
-| Energy | **XOM** | $161.50 | +0.82% | Stable 🟢 |
-| Energy | **CVX** | $211.99 | -0.22% | Stable 🔴 |
-| Energy | **COP** | $138.48 | +1.23% | Stable 🟢 |
-| Tech | **TSLA** | $413.73 | +3.43% | Stable 🟢 |
-| Tech | **AAPL** | $354.00 | -1.27% | Stable 🔴 |
-| Tech | **MSFT** | $487.20 | -1.15% | Stable 🔴 |
-| Tech | **GOOGL** | $295.16 | +7.35% | Stable 🟢 |
-| Tech | **NVDA** | $152.55 | +1.37% | Stable 🟢 |
-| Finance | **JPM** | $322.31 | -0.20% | Stable 🔴 |
-| Finance | **BAC** | $48.64 | -0.88% | Stable 🔴 |
-| Finance | **GS** | $830.53 | +2.17% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,649.90 | +0.28% | Stable 🟢 |
-| Precious Metals | **SI=F** | $43.18 | +0.03% | Stable 🟢 |
-| Precious Metals | **GOLD** | $39.48 | -1.79% | Stable 🔴 |
-
-
-*(Connection Error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15))*
-
-----------------------------------------
-
-### 📊 USA Market Update - 01/12/2026 06:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $610.65 | +0.79% | Stable 🟢 |
-| Military | **RTX** | $199.02 | +0.27% | Stable 🟢 |
-| Military | **NOC** | $558.59 | -0.51% | Stable 🔴 |
-| Energy | **XOM** | $161.50 | +0.82% | Stable 🟢 |
-| Energy | **CVX** | $211.99 | -0.22% | Stable 🔴 |
-| Energy | **COP** | $138.48 | +1.23% | Stable 🟢 |
-| Tech | **TSLA** | $413.73 | +3.43% | Stable 🟢 |
-| Tech | **AAPL** | $354.00 | -1.27% | Stable 🔴 |
-| Tech | **MSFT** | $487.20 | -1.15% | Stable 🔴 |
