@@ -1,3 +1,31 @@
+### 📊 USA Market Update - 05/12/2026 02:01:25
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $622.79 | +0.73% | Stable 🟢 |
+| Military | **RTX** | $206.66 | +0.57% | Stable 🟢 |
+| Military | **NOC** | $586.64 | +0.17% | ⚠️ Overbought! 🟢 |
+| Energy | **XOM** | $161.77 | +0.25% | Stable 🟢 |
+| Energy | **CVX** | $211.91 | -0.20% | Stable 🔴 |
+| Energy | **COP** | $137.34 | -0.12% | Stable 🔴 |
+| Tech | **TSLA** | $412.40 | -2.91% | Stable 🔴 |
+| Tech | **AAPL** | $345.96 | -0.26% | Stable 🔴 |
+| Tech | **MSFT** | $448.15 | -4.06% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $285.51 | -2.13% | Stable 🔴 |
+| Tech | **NVDA** | $138.96 | -7.71% | Stable 🔴 |
+| Finance | **JPM** | $318.39 | -0.79% | Stable 🔴 |
+| Finance | **BAC** | $46.55 | -1.98% | ✅ Oversale 🔴 |
+| Finance | **GS** | $821.08 | -2.55% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,789.70 | +0.50% | Stable 🟢 |
+| Precious Metals | **SI=F** | $46.26 | +0.73% | Stable 🟢 |
+| Precious Metals | **GOLD** | $41.01 | +0.53% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is rotating out of growth-heavy Technology equities (-2.6% to -7.7%) into defensive havens, with safe-haven flows
+----------------------------------------
+
 ### 📊 USA Market Update - 05/12/2026 01:01:34
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1026,3 @@ Here is your professional market analysis based on the provided data:
 ### 📊 USA Market Update - 03/12/2026 16:01:28
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $606.65 | +1.23% | Stable 🟢 |
-| Military | **RTX** | $203.76 | +1.77% | Stable 🟢 |
-| Military | **NOC** | $565.61 | +1.92% | Stable 🟢 |
-| Energy | **XOM** | $163.06 | +0.59% | Stable 🟢 |
-| Energy | **CVX** | $215.67 | +0.96% | Stable 🟢 |
-| Energy | **COP** | $140.68 | +0.49% | Stable 🟢 |
-| Tech | **TSLA** | $424.59 | +0.03% | Stable 🟢 |
-| Tech | **AAPL** | $350.95 | -0.07% | Stable 🔴 |
-| Tech | **MSFT** | $476.54 | +0.23% | Stable 🟢 |
-| Tech | **GOOGL** | $291.63 | -2.78% | Stable 🔴 |
-| Tech | **NVDA** | $151.72 | -3.16% | Stable 🔴 |
-| Finance | **JPM** | $325.10 | +0.31% | Stable 🟢 |
-| Finance | **BAC** | $48.50 | -0.41% | Stable 🔴 |
-| Finance | **GS** | $846.95 | -0.24% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,680.90 | +0.04% | Stable 🟢 |
-| Precious Metals | **SI=F** | $45.50 | +2.86% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.04 | -0.73% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-Here is your professional market analysis based on the latest data:
-
-* **Market Trend**: Capital is actively rotating into defensive and hard asset sectors, with strong inflows driving Military (+1.23% to +1.92%) and Silver (+2.86%) higher, while aggressive profit-taking weighs down Mega-Cap Tech, led by steep declines in NVDA (-3.16%) and GOOGL (-2.78%).
-* **Key Tickers to Watch**: **NVDA** warrants close monitoring following a sharp 3.16% drop that pushes it toward short-term oversold levels, while **SI=F (Silver)** shows strong upside momentum, surging 2.86% to test resistance amid heightened demand for safe-haven assets.
-* **Actionable Strategy**: Consider taking partial profits on outperforming Military holdings while waiting for stabilization in Mega-Cap Tech before deploying fresh capital; maintain a cautious stance and utilize trailing stop-losses on volatile positions.
-----------------------------------------
-
-### 📊 USA Market Update - 03/12/2026 15:01:30
