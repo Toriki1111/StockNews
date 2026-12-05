@@ -1,3 +1,36 @@
+### 📊 USA Market Update - 05/12/2026 17:01:26
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $627.11 | +1.43% | Stable 🟢 |
+| Military | **RTX** | $206.26 | +0.37% | ⚠️ Overbought! 🟢 |
+| Military | **NOC** | $586.80 | +0.20% | ⚠️ Overbought! 🟢 |
+| Energy | **XOM** | $162.30 | +0.58% | Stable 🟢 |
+| Energy | **CVX** | $212.31 | -0.01% | Stable 🔴 |
+| Energy | **COP** | $137.33 | -0.13% | Stable 🔴 |
+| Tech | **TSLA** | $410.65 | -3.32% | Stable 🔴 |
+| Tech | **AAPL** | $345.87 | -0.28% | Stable 🔴 |
+| Tech | **MSFT** | $450.00 | -3.66% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $285.39 | -2.17% | Stable 🔴 |
+| Tech | **NVDA** | $138.81 | -7.81% | Stable 🔴 |
+| Finance | **JPM** | $317.85 | -0.95% | Stable 🔴 |
+| Finance | **BAC** | $46.80 | -1.45% | Stable 🔴 |
+| Finance | **GS** | $819.50 | -2.74% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,783.30 | +0.33% | Stable 🟢 |
+| Precious Metals | **SI=F** | $45.68 | -0.53% | Stable 🔴 |
+| Precious Metals | **GOLD** | $41.23 | +1.08% | Stable 🟢 |
+
+
+*(AI Error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+)*
+
+----------------------------------------
+
 ### 📊 USA Market Update - 05/12/2026 16:01:35
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1031,3 @@ Here is your professional market analysis based on the latest data:
 | Finance | **BAC** | $48.50 | -0.41% | Stable 🔴 |
 | Finance | **GS** | $846.95 | -0.24% | Stable 🔴 |
 | Precious Metals | **GC=F** | $3,774.90 | +2.59% | Stable 🟢 |
-| Precious Metals | **SI=F** | $46.17 | +4.37% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.04 | -0.73% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-* **
-----------------------------------------
-
-### 📊 USA Market Update - 04/12/2026 07:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $618.28 | +1.92% | Stable 🟢 |
-| Military | **RTX** | $205.49 | +0.85% | Stable 🟢 |
-| Military | **NOC** | $585.63 | +3.54% | ⚠️ Overbought! 🟢 |
-| Energy | **XOM** | $161.37 | -1.04% | Stable 🔴 |
-| Energy | **CVX** | $212.33 | -1.55% | Stable 🔴 |
-| Energy | **COP** | $137.51 | -2.25% | Stable 🔴 |
-| Tech | **TSLA** | $424.76 | +0.04% | Stable 🟢 |
-| Tech | **AAPL** | $346.85 | -1.17% | Stable 🔴 |
-| Tech | **MSFT** | $467.11 | -1.98% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $291.71 | +0.03% | Stable 🟢 |
-| Tech | **NVDA** | $150.57 | -0.76% | Stable 🔴 |
-| Finance | **JPM** | $320.91 | -1.29% | Stable 🔴 |
-| Finance | **BAC** | $47.49 | -2.08% | Stable 🔴 |
-| Finance | **GS** | $842.57 | -0.52% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,759.30 | +2.17% | Stable 🟢 |
-| Precious Metals | **SI=F** | $46.01 | +4.02% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.79 | +7.23% | Stable 🟢 |
