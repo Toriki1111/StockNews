@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 05/12/2026 09:01:25
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $618.28 | +1.92% | Stable 🟢 |
+| Military | **RTX** | $205.49 | +0.85% | Stable 🟢 |
+| Military | **NOC** | $585.63 | +3.54% | ⚠️ Overbought! 🟢 |
+| Energy | **XOM** | $161.37 | -1.04% | Stable 🔴 |
+| Energy | **CVX** | $212.33 | -1.55% | Stable 🔴 |
+| Energy | **COP** | $137.51 | -2.25% | Stable 🔴 |
+| Tech | **TSLA** | $424.76 | +0.04% | ⚠️ Overbought! 🟢 |
+| Tech | **AAPL** | $346.85 | -1.17% | Stable 🔴 |
+| Tech | **MSFT** | $467.11 | -1.98% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $291.71 | +0.03% | Stable 🟢 |
+| Tech | **NVDA** | $150.57 | -0.76% | Stable 🔴 |
+| Finance | **JPM** | $320.91 | -1.29% | Stable 🔴 |
+| Finance | **BAC** | $47.49 | -2.08% | Stable 🔴 |
+| Finance | **GS** | $842.57 | -0.52% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,820.10 | +1.30% | Stable 🟢 |
+| Precious Metals | **SI=F** | $46.50 | +1.25% | Stable 🟢 |
+| Precious Metals | **GOLD** | $40.79 | +7.23% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis based on the latest data:
+
+* **Market Trend**: Capital is rotating out of cyclical equities—with broad pullbacks across Energy, Tech, and Finance—and seeking safe haven in Military contractors and Precious Metals, highlighted by a massive +7.23% surge in **GOLD**.
+* **Key Tickers to Watch**: **NOC** (+3.54%) has flashed an overbought technical warning amid the defense sector rally, while **MSFT** presents a compelling setup as it trades down (-1.98%) into oversold territory.
+* **Actionable Strategy**: Consider taking partial profits on overbought defense positions like **NOC**, and begin accumulating fundamentally strong mega-cap tech assets like **MSFT** on weakness while maintaining a defensive posture.
+----------------------------------------
+
 ### 📊 USA Market Update - 05/12/2026 08:01:25
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1030,3 @@ Here is your professional market analysis based on the latest data:
 * **Key Tickers to Watch**: **NOC** has flashed an overbought warning after rallying +3.14% amid heightened sector strength, while **MSFT** presents a compelling technical entry after dropping -1.62% into oversold territory.
 * **Actionable Strategy**: Take short-term profits on overextended defense assets like NOC, and begin cautiously accumulating oversold mega-cap tech leaders like MSFT for a mean-reversion bounce.
 ----------------------------------------
-
-### 📊 USA Market Update - 03/12/2026 23:01:31
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $614.61 | +1.31% | Stable 🟢 |
-| Military | **RTX** | $204.50 | +0.36% | Stable 🟢 |
-| Military | **NOC** | $574.92 | +1.65% | Stable 🟢 |
-| Energy | **XOM** | $161.68 | -0.85% | Stable 🔴 |
-| Energy | **CVX** | $213.12 | -1.18% | Stable 🔴 |
-| Energy | **COP** | $137.76 | -2.08% | Stable 🔴 |
-| Tech | **TSLA** | $425.86 | +0.30% | Stable 🟢 |
-| Tech | **AAPL** | $344.96 | -1.71% | Stable 🔴 |
-| Tech | **MSFT** | $467.21 | -1.96% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $291.25 | -0.13% | Stable 🔴 |
-| Tech | **NVDA** | $151.14 | -0.38% | Stable 🔴 |
-| Finance | **JPM** | $320.37 | -1.45% | Stable 🔴 |
-| Finance | **BAC** | $47.53 | -1.99% | Stable 🔴 |
-| Finance | **GS** | $845.41 | -0.18% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,784.20 | +2.85% | Stable 🟢 |
-| Precious Metals | **SI=F** | $46.47 | +5.05% | Stable 🟢 |
-| Precious Metals | **GOLD** | $39.74 | +4.47% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is aggressively rotating out of equities—evidenced by broad declines across Tech, Energy, and Finance—and seeking safety in Defense and Precious Metals. 
-2. **Key Tickers to Watch**: **MSFT** flashes an "Oversold" signal following a steep -1.96% drop, while **SI=F** (Silver) surges +5.05%, reflecting strong safe-haven demand.
-3. **Actionable Strategy**: Accumulate oversold tech leaders like MSFT for a mean-reversion bounce, while maintaining defensive exposure by holding precious metals.
-----------------------------------------
-
-### 📊 USA Market Update - 03/12/2026 22:01:31
