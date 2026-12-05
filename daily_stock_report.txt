@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 05/12/2026 11:01:22
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $627.11 | +1.43% | Stable 🟢 |
+| Military | **RTX** | $206.26 | +0.37% | ⚠️ Overbought! 🟢 |
+| Military | **NOC** | $586.80 | +0.20% | ⚠️ Overbought! 🟢 |
+| Energy | **XOM** | $162.30 | +0.58% | Stable 🟢 |
+| Energy | **CVX** | $212.31 | -0.01% | Stable 🔴 |
+| Energy | **COP** | $137.33 | -0.13% | Stable 🔴 |
+| Tech | **TSLA** | $410.65 | -3.32% | Stable 🔴 |
+| Tech | **AAPL** | $345.87 | -0.28% | Stable 🔴 |
+| Tech | **MSFT** | $450.00 | -3.66% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $285.39 | -2.17% | Stable 🔴 |
+| Tech | **NVDA** | $138.81 | -7.81% | Stable 🔴 |
+| Finance | **JPM** | $317.85 | -0.95% | Stable 🔴 |
+| Finance | **BAC** | $46.80 | -1.45% | Stable 🔴 |
+| Finance | **GS** | $819.50 | -2.74% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,820.10 | +1.30% | Stable 🟢 |
+| Precious Metals | **SI=F** | $46.50 | +1.25% | Stable 🟢 |
+| Precious Metals | **GOLD** | $41.23 | +1.08% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis based on the latest data:
+
+* **Market Trend**: Capital is rotating out of risk-on Technology and Financial sectors into defensive havens, driving gains in Military contractors and Precious Metals amid a broader market pullback.
+* **Key Tickers to Watch**: **NVDA** suffered a sharp 7.81% drop to $138.81 reflecting aggressive tech selling, while **MSFT** sits at $450.00 flashing an "Oversold" signal that demands close monitoring for a potential reversal.
+* **Actionable Strategy**: Consider taking partial profits on overbought Military names like **RTX** and **NOC**, while selectively accumulating oversold mega-cap tech like **MSFT** using strict stop-loss measures.
+----------------------------------------
+
 ### 📊 USA Market Update - 05/12/2026 10:01:31
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1030,3 @@ Here is your professional market analysis based on the latest data:
 1. **Market Trend**: Capital is aggressively rotating into safe-haven assets (Precious Metals up 2.6% to 5.5%) and Defense sectors (LMT, RTX, NOC up 0.9% to 3.5%) due to geopolitical or macro hedging, while broader Tech, Energy, and Finance sectors face broad-based selling pressure.
 2. **Key Tickers to Watch**: **NOC** is flashing a technical "Overbought" warning after a +3.47% surge, while **MSFT** is flagged as "Oversold" amid a -1.78% pullback, presenting a classic divergence between momentum strength and value dip-buying opportunities.
 3. **Actionable Strategy**: Take partial profits on heavily extended military stocks like NOC, initiate staggered accumulation on oversold blue-chip tech like MSFT, and maintain a long allocation in precious metals (GC=F, SI=F) as a portfolio hedge.
-----------------------------------------
-
-### 📊 USA Market Update - 04/12/2026 01:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $621.81 | +2.50% | Stable 🟢 |
-| Military | **RTX** | $205.24 | +0.73% | Stable 🟢 |
-| Military | **NOC** | $584.33 | +3.31% | ⚠️ Overbought! 🟢 |
-| Energy | **XOM** | $162.12 | -0.58% | Stable 🔴 |
-| Energy | **CVX** | $213.38 | -1.06% | Stable 🔴 |
-| Energy | **COP** | $138.12 | -1.82% | Stable 🔴 |
-| Tech | **TSLA** | $427.29 | +0.64% | Stable 🟢 |
-| Tech | **AAPL** | $345.45 | -1.57% | Stable 🔴 |
-| Tech | **MSFT** | $468.21 | -1.75% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $290.99 | -0.22% | Stable 🔴 |
-| Tech | **NVDA** | $151.16 | -0.37% | Stable 🔴 |
-| Finance | **JPM** | $321.23 | -1.19% | Stable 🔴 |
-| Finance | **BAC** | $47.65 | -1.75% | Stable 🔴 |
-| Finance | **GS** | $844.54 | -0.28% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,770.90 | +2.48% | Stable 🟢 |
-| Precious Metals | **SI=F** | $46.60 | +5.33% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.23 | +5.75% | Stable 🟢 |
-
-
-*(AI Error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-)*
