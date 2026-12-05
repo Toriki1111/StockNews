@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 06/12/2026 04:01:29
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $627.11 | +1.43% | Stable 🟢 |
+| Military | **RTX** | $206.26 | +0.37% | ⚠️ Overbought! 🟢 |
+| Military | **NOC** | $586.80 | +0.20% | ⚠️ Overbought! 🟢 |
+| Energy | **XOM** | $162.30 | +0.58% | Stable 🟢 |
+| Energy | **CVX** | $212.31 | -0.01% | Stable 🔴 |
+| Energy | **COP** | $137.33 | -0.13% | Stable 🔴 |
+| Tech | **TSLA** | $410.65 | -3.32% | Stable 🔴 |
+| Tech | **AAPL** | $345.87 | -0.28% | Stable 🔴 |
+| Tech | **MSFT** | $450.00 | -3.66% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $285.39 | -2.17% | Stable 🔴 |
+| Tech | **NVDA** | $138.81 | -7.81% | Stable 🔴 |
+| Finance | **JPM** | $317.85 | -0.95% | Stable 🔴 |
+| Finance | **BAC** | $46.80 | -1.45% | Stable 🔴 |
+| Finance | **GS** | $819.50 | -2.74% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,783.30 | +0.33% | Stable 🟢 |
+| Precious Metals | **SI=F** | $45.68 | -0.53% | Stable 🔴 |
+| Precious Metals | **GOLD** | $41.23 | +1.08% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating defensively into Military and Energy sectors alongside Precious Metals, while aggressive capital flight hits major Tech and Finance stocks.
+2. **Key Tickers to Watch**: NVDA plummeted 7.81% amid a broader tech sell-off, while MSFT is flagged as oversold at $450.00 following a 3.66% drop.
+3. **Actionable Strategy**: Accumulate oversold blue-chip tech cautiously on dips, but prioritize profit-taking on overbought military assets like RTX and NOC.
+----------------------------------------
+
 ### 📊 USA Market Update - 06/12/2026 03:01:26
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -985,36 +1015,6 @@ Here is your professional market analysis based on the latest data:
 ----------------------------------------
 
 ### 📊 USA Market Update - 04/12/2026 19:01:35
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $618.28 | +1.92% | Stable 🟢 |
-| Military | **RTX** | $205.49 | +0.85% | Stable 🟢 |
-| Military | **NOC** | $585.63 | +3.54% | ⚠️ Overbought! 🟢 |
-| Energy | **XOM** | $161.37 | -1.04% | Stable 🔴 |
-| Energy | **CVX** | $212.33 | -1.55% | Stable 🔴 |
-| Energy | **COP** | $137.51 | -2.25% | Stable 🔴 |
-| Tech | **TSLA** | $424.76 | +0.04% | Stable 🟢 |
-| Tech | **AAPL** | $346.85 | -1.17% | Stable 🔴 |
-| Tech | **MSFT** | $467.11 | -1.98% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $291.71 | +0.03% | Stable 🟢 |
-| Tech | **NVDA** | $150.57 | -0.76% | Stable 🔴 |
-| Finance | **JPM** | $320.91 | -1.29% | Stable 🔴 |
-| Finance | **BAC** | $47.49 | -2.08% | Stable 🔴 |
-| Finance | **GS** | $842.57 | -0.52% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,680.60 | -2.39% | Stable 🔴 |
-| Precious Metals | **SI=F** | $43.84 | -4.54% | Stable 🔴 |
-| Precious Metals | **GOLD** | $40.79 | +7.23% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is rotating decisively out of cyclical sectors—including Energy, Finance, and Precious Metals—and flowing into the Military/Defense sector amidst ongoing geopolitical premiums.
-2. **Key Tickers to Watch**: **NOC** is flashing an "Overbought" warning after a +3.54% surge, while **MSFT** presents a classic "Oversold" opportunity down -1.98% in a mixed tech landscape. 
-3. **Actionable Strategy**: Consider taking partial profits on overextended defense holdings like NOC, and begin gradually accumulating oversold mega-cap tech leaders like MSFT for a mean-reversion bounce.
-----------------------------------------
-
-### 📊 USA Market Update - 04/12/2026 18:01:40
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
 | Military | **LMT** | $618.28 | +1.92% | Stable 🟢 |
