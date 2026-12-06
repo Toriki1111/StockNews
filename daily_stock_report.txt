@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 06/12/2026 15:01:24
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $627.11 | +1.43% | Stable 🟢 |
+| Military | **RTX** | $206.26 | +0.37% | ⚠️ Overbought! 🟢 |
+| Military | **NOC** | $586.80 | +0.20% | ⚠️ Overbought! 🟢 |
+| Energy | **XOM** | $162.30 | +0.58% | Stable 🟢 |
+| Energy | **CVX** | $212.31 | -0.01% | Stable 🔴 |
+| Energy | **COP** | $137.33 | -0.13% | Stable 🔴 |
+| Tech | **TSLA** | $410.65 | -3.32% | Stable 🔴 |
+| Tech | **AAPL** | $345.87 | -0.28% | Stable 🔴 |
+| Tech | **MSFT** | $450.00 | -3.66% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $285.39 | -2.17% | Stable 🔴 |
+| Tech | **NVDA** | $138.81 | -7.81% | Stable 🔴 |
+| Finance | **JPM** | $317.85 | -0.95% | Stable 🔴 |
+| Finance | **BAC** | $46.80 | -1.45% | Stable 🔴 |
+| Finance | **GS** | $819.50 | -2.74% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,783.30 | +0.33% | Stable 🟢 |
+| Precious Metals | **SI=F** | $46.12 | +0.43% | Stable 🟢 |
+| Precious Metals | **GOLD** | $41.23 | +1.08% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis based on the latest data:
+
+* **Market Trend**: Capital is rotating out of growth-heavy Technology stocks—led by significant drops in NVDA (-7.81%) and MSFT (-3.66%)—and seeking safety in Defensive Military assets and Precious Metals.
+* **Key Tickers to Watch**: NVDA warrants close observation following its sharp -7.81% correction, while MSFT is flagging as an oversold opportunity at $450.00. Meanwhile, defense contractor RTX shows overbought technical indicators despite modest gains.
+* **Actionable Strategy**: Consider taking partial profits on overbought defense holdings while selectively accumulating high-quality, oversold technology blue-chips like MSFT for the medium term.
+----------------------------------------
+
 ### 📊 USA Market Update - 06/12/2026 14:01:26
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -993,38 +1025,6 @@ Here is your professional market analysis based on the latest data:
 ----------------------------------------
 
 ### 📊 USA Market Update - 05/12/2026 06:01:25
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $627.11 | +1.43% | Stable 🟢 |
-| Military | **RTX** | $206.26 | +0.37% | ⚠️ Overbought! 🟢 |
-| Military | **NOC** | $586.80 | +0.20% | ⚠️ Overbought! 🟢 |
-| Energy | **XOM** | $162.30 | +0.58% | Stable 🟢 |
-| Energy | **CVX** | $212.31 | -0.01% | Stable 🔴 |
-| Energy | **COP** | $137.33 | -0.13% | Stable 🔴 |
-| Tech | **TSLA** | $410.65 | -3.32% | Stable 🔴 |
-| Tech | **AAPL** | $345.87 | -0.28% | Stable 🔴 |
-| Tech | **MSFT** | $450.00 | -3.66% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $285.39 | -2.17% | Stable 🔴 |
-| Tech | **NVDA** | $138.81 | -7.81% | Stable 🔴 |
-| Finance | **JPM** | $317.85 | -0.95% | Stable 🔴 |
-| Finance | **BAC** | $46.80 | -1.45% | Stable 🔴 |
-| Finance | **GS** | $819.50 | -2.74% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,820.10 | +1.30% | Stable 🟢 |
-| Precious Metals | **SI=F** | $46.50 | +1.25% | Stable 🟢 |
-| Precious Metals | **GOLD** | $41.23 | +1.08% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-Here is your professional market analysis based on the latest data:
-
-* **Market Trend**: Capital is clearly rotating out of high-valuation Technology and Financials into defensive safe-havens, with strong inflows observed in Precious Metals and the Military sector. 
-* **Key Tickers to Watch**: NVDA plummeted 7.81%, while MSFT hit oversold territory at a 3.66% loss, presenting potential deep-value entry points for long-term investors. Concurrently, RTX and NOC are flashing overbought warnings after steady gains, signaling limited near-term upside.
-* **Actionable Strategy**: Accumulate oversold mega-cap tech selectively while taking partial profits on overbought defense names, and maintain a strategic allocation in precious metals (GC=F, SI=F) to hedge against ongoing macroeconomic volatility.
-----------------------------------------
-
-### 📊 USA Market Update - 05/12/2026 05:01:20
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
 | Military | **LMT** | $627.11 | +1.43% | Stable 🟢 |
