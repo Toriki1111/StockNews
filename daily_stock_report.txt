@@ -1,3 +1,32 @@
+### 📊 USA Market Update - 10/12/2026 03:01:29
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $622.39 | -0.10% | Stable 🔴 |
+| Military | **RTX** | $205.01 | +0.70% | Stable 🟢 |
+| Military | **NOC** | $571.96 | -0.33% | Stable 🔴 |
+| Energy | **XOM** | $162.26 | -0.30% | Stable 🔴 |
+| Energy | **CVX** | $211.69 | -0.36% | Stable 🔴 |
+| Energy | **COP** | $135.82 | -0.68% | Stable 🔴 |
+| Tech | **TSLA** | $353.02 | -3.20% | Stable 🔴 |
+| Tech | **AAPL** | $349.21 | -1.37% | Stable 🔴 |
+| Tech | **MSFT** | $454.78 | -4.63% | Stable 🔴 |
+| Tech | **GOOGL** | $280.42 | -1.45% | Stable 🔴 |
+| Tech | **NVDA** | $131.05 | +0.92% | Stable 🟢 |
+| Finance | **JPM** | $311.32 | -0.07% | ✅ Oversale 🔴 |
+| Finance | **BAC** | $46.56 | +0.03% | ✅ Oversale 🟢 |
+| Finance | **GS** | $811.87 | +0.70% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,790.40 | -0.18% | Stable 🔴 |
+| Precious Metals | **SI=F** | $45.63 | +1.58% | Stable 🟢 |
+| Precious Metals | **GOLD** | $40.74 | +0.17% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is rotating out of mega-cap Technology stocks (led by steep drops in MSFT and TSLA) and defensive energy assets, while selective defensive inflows are trickling into Gold/Silver and specific defense contractors.
+* **Key Tickers to Watch**: Microsoft (**MSFT**) warrants attention following a sharp 4.63% drawdown, alongside JPMorgan (**
+----------------------------------------
+
 ### 📊 USA Market Update - 10/12/2026 02:01:35
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -996,35 +1025,5 @@ Here is your professional market advisory report:
 1. **Market Trend**: Capital is rotating defensively into precious metals (Gold futures at $3,802.20; Silver at $45.68) and selective mega-cap tech, while broad liquidations heavily impact high-beta stocks, aerospace, and energy sectors.
 2. **Key Tickers to Watch**: **TSLA** suffered a severe correction (-10.36% to $368.12) driven by heavy sell pressure, whereas **MSFT** ($458.57, +1.90%) is flagged with an "Oversale" signal, presenting potential institutional dip-buying interest.
 3. **Actionable Strategy**: Exercise caution and wait for market stabilization; consider scaling into fundamentally strong, oversold large-cap tech while utilizing tight stop-losses on recent momentum losers.
-----------------------------------------
-
-### 📊 USA Market Update - 08/12/2026 17:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $618.24 | -1.41% | Stable 🔴 |
-| Military | **RTX** | $203.16 | -1.50% | Stable 🔴 |
-| Military | **NOC** | $575.09 | -2.00% | Stable 🔴 |
-| Energy | **XOM** | $162.15 | -0.09% | Stable 🔴 |
-| Energy | **CVX** | $212.02 | -0.14% | Stable 🔴 |
-| Energy | **COP** | $136.01 | -0.96% | Stable 🔴 |
-| Tech | **TSLA** | $368.12 | -10.36% | Stable 🔴 |
-| Tech | **AAPL** | $349.46 | +1.04% | Stable 🟢 |
-| Tech | **MSFT** | $458.57 | +1.90% | ✅ Oversale 🟢 |
-| Tech | **GOOGL** | $287.75 | +0.83% | Stable 🟢 |
-| Tech | **NVDA** | $130.87 | -5.72% | Stable 🔴 |
-| Finance | **JPM** | $314.78 | -0.97% | Stable 🔴 |
-| Finance | **BAC** | $46.54 | -0.56% | ✅ Oversale 🔴 |
-| Finance | **GS** | $801.50 | -2.20% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,807.10 | +0.59% | Stable 🟢 |
-| Precious Metals | **SI=F** | $45.95 | +2.95% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.93 | -0.73% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is rotating defensively into mega-cap tech while broad liquidation hits high-beta growth, defense, and finance. Safe-haven flows remain active, evidenced by gains in precious metals like silver (SI=F).
-2. **Key Tickers to Watch**: TSLA experienced a severe correction (-10.36%) reflecting aggressive profit-taking, while MSFT is flagged as an "Oversale" opportunity with a +1.90% bounce, indicating strong dip-buying interest.
-3. **Actionable Strategy**: Accumulate oversold blue-chip tech leaders like MSFT for a mean reversion, but maintain strict stop-losses on high-volatility names like TSLA and NVDA until downside momentum stabilizes.
 ----------------------------------------
 
