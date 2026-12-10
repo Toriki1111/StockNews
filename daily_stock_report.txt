@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 11/12/2026 02:01:41
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $622.63 | +0.13% | Stable 🟢 |
+| Military | **RTX** | $204.91 | -0.34% | Stable 🔴 |
+| Military | **NOC** | $574.86 | +0.48% | Stable 🟢 |
+| Energy | **XOM** | $160.56 | -1.68% | Stable 🔴 |
+| Energy | **CVX** | $210.12 | -1.06% | Stable 🔴 |
+| Energy | **COP** | $135.49 | -0.46% | Stable 🔴 |
+| Tech | **TSLA** | $346.80 | -0.64% | Stable 🔴 |
+| Tech | **AAPL** | $342.96 | -2.64% | Stable 🔴 |
+| Tech | **MSFT** | $443.49 | -3.14% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $272.11 | -3.69% | Stable 🔴 |
+| Tech | **NVDA** | $126.46 | -4.79% | Stable 🔴 |
+| Finance | **JPM** | $304.94 | -2.48% | ✅ Oversale 🔴 |
+| Finance | **BAC** | $45.53 | -1.97% | ✅ Oversale 🔴 |
+| Finance | **GS** | $800.04 | -1.98% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,741.40 | -1.59% | Stable 🔴 |
+| Precious Metals | **SI=F** | $44.25 | -2.68% | Stable 🔴 |
+| Precious Metals | **GOLD** | $39.51 | -4.07% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is broadly exiting risk assets, with severe downward pressure across Big Tech, Financials, and Precious Metals, while the Military sector shows relative resilience.
+2. **Key Tickers to Watch**: **MSFT** (-3.14%) and **JPM** (-2.48%) have triggered official oversold signals, presenting potential deep-value entry points after aggressive macro selling.
+3. **Actionable Strategy**: Initiate staged, defensive accumulation on flagged oversold blue-chips like MSFT and JPM while maintaining cash reserves until broader tech momentum stabilizes.
+----------------------------------------
+
 ### 📊 USA Market Update - 11/12/2026 01:01:29
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -996,35 +1026,5 @@ Here is your professional market analysis based on the provided data:
 | Finance | **GS** | $806.23 | +0.59% | Stable 🟢 |
 | Precious Metals | **GC=F** | $3,804.60 | +0.20% | Stable 🟢 |
 | Precious Metals | **SI=F** | $45.38 | +1.02% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.67 | -0.64% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is rotating aggressively into large-cap technology—led by Microsoft (+3.99%) and Apple (+1.31%)—while defensive sectors like energy, defense, and precious metals display muted, range-bound consolidation. 
-2. **Key Tickers to Watch**: JPMorgan Chase (**JPM**) warrants immediate attention as it triggers an oversold signal alongside a -1.03% dip, presenting a potential value entry. Concurrently, **MSFT** demands monitoring for momentum continuation following its sharp +3.99% surge.
-3. **Actionable Strategy**: Accumulate blue-chip financial equities flashing oversold conditions while scaling into tech leaders on minor intraday pullbacks. Maintain defensive hedges in precious metals (Gold at $3,804.60) to protect against broader macroeconomic volatility.
-----------------------------------------
-
-### 📊 USA Market Update - 09/12/2026 16:01:35
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $623.01 | +0.77% | Stable 🟢 |
-| Military | **RTX** | $203.59 | +0.21% | Stable 🟢 |
-| Military | **NOC** | $573.85 | -0.22% | Stable 🔴 |
-| Energy | **XOM** | $162.74 | +0.36% | Stable 🟢 |
-| Energy | **CVX** | $212.45 | +0.20% | Stable 🟢 |
-| Energy | **COP** | $136.75 | +0.54% | Stable 🟢 |
-| Tech | **TSLA** | $364.70 | -0.93% | Stable 🔴 |
-| Tech | **AAPL** | $354.05 | +1.31% | Stable 🟢 |
-| Tech | **MSFT** | $476.88 | +3.99% | Stable 🟢 |
-| Tech | **GOOGL** | $284.55 | -1.11% | Stable 🔴 |
-| Tech | **NVDA** | $129.86 | -0.77% | Stable 🔴 |
-| Finance | **JPM** | $311.53 | -1.03% | ✅ Oversale 🔴 |
-| Finance | **BAC** | $46.54 | +0.00% | ✅ Oversale 🟡 |
-| Finance | **GS** | $806.23 | +0.59% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,796.80 | -0.01% | Stable 🔴 |
-| Precious Metals | **SI=F** | $45.33 | +0.90% | Stable 🟢 |
 | Precious Metals | **GOLD** | $40.67 | -0.64% | Stable 🔴 |
 
