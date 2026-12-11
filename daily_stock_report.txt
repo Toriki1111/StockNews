@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 12/12/2026 00:01:45
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $614.01 | -0.70% | Stable 🔴 |
+| Military | **RTX** | $207.63 | +1.42% | Stable 🟢 |
+| Military | **NOC** | $568.90 | -0.88% | Stable 🔴 |
+| Energy | **XOM** | $152.61 | -5.22% | ✅ Oversale 🔴 |
+| Energy | **CVX** | $199.38 | -5.09% | ✅ Oversale 🔴 |
+| Energy | **COP** | $129.26 | -4.40% | Stable 🔴 |
+| Tech | **TSLA** | $344.97 | -0.83% | Stable 🔴 |
+| Tech | **AAPL** | $340.16 | -0.37% | Stable 🔴 |
+| Tech | **MSFT** | $440.08 | -0.35% | ✅ Oversale 🔴 |
+| Tech | **GOOGL** | $267.93 | -1.49% | Stable 🔴 |
+| Tech | **NVDA** | $126.33 | +0.61% | Stable 🟢 |
+| Finance | **JPM** | $305.12 | +0.64% | ✅ Oversale 🟢 |
+| Finance | **BAC** | $45.83 | +1.12% | ✅ Oversale 🟢 |
+| Finance | **GS** | $801.42 | +1.36% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,732.20 | -0.36% | Stable 🔴 |
+| Precious Metals | **SI=F** | $43.38 | -1.20% | Stable 🔴 |
+| Precious Metals | **GOLD** | $40.47 | +2.75% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis based on the latest data:
+
+* **Market Trend**: Capital is rotating defensively into large-cap financials and select defense contractors, while heavy liquidations are slamming the energy sector alongside minor profit-taking in mega-cap tech and precious metals.
+* **Key Tickers to Watch**: **XOM** and **CVX** warrant immediate attention as both are flashing "Oversold" signals with steep losses exceeding 5%, presenting a classic mean-reversion setup.
+* **Actionable Strategy**: Begin scaling into fundamentally strong, oversold energy plays (XOM, CVX) using staggered limit orders, while maintaining tight stop-losses given the broader downward momentum.
+----------------------------------------
+
 ### 📊 USA Market Update - 11/12/2026 23:01:36
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,36 +1030,3 @@ Here is your professional market analysis based on the provided data:
 | Finance | **BAC** | $46.44 | -0.21% | ✅ Oversale 🔴 |
 | Finance | **GS** | $816.21 | +1.24% | Stable 🟢 |
 | Precious Metals | **GC=F** | $3,793.50 | -0.22% | Stable 🔴 |
-| Precious Metals | **SI=F** | $45.42 | -0.09% | Stable 🔴 |
-| Precious Metals | **GOLD** | $41.19 | +1.28% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is rotating defensively out of mega-cap technology—evidenced by steep declines in TSLA (-4.30%) and MSFT (-3.98%)—while selective inflows support defense, banking, and safe-haven gold.
-2. **Key Tickers to Watch**: **TSLA** (-4.30%) and **MSFT** (-3.98%) demand close monitoring due to sharp downward pressure, whereas **BAC** flashes an "Oversold" signal, presenting a potential value entry point in the finance sector.
-3. **Actionable Strategy**: Exercise caution with tech holdings and wait for consolidation, while looking to accumulate oversold financial assets like BAC and maintaining core defensive positions in energy and precious metals.
-----------------------------------------
-
-### 📊 USA Market Update - 10/12/2026 14:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $621.81 | -0.19% | Stable 🔴 |
-| Military | **RTX** | $205.62 | +1.00% | Stable 🟢 |
-| Military | **NOC** | $572.13 | -0.30% | Stable 🔴 |
-| Energy | **XOM** | $163.31 | +0.35% | Stable 🟢 |
-| Energy | **CVX** | $212.37 | -0.04% | Stable 🔴 |
-| Energy | **COP** | $136.12 | -0.46% | Stable 🔴 |
-| Tech | **TSLA** | $349.02 | -4.30% | Stable 🔴 |
-| Tech | **AAPL** | $352.27 | -0.50% | Stable 🔴 |
-| Tech | **MSFT** | $457.89 | -3.98% | Stable 🔴 |
-| Tech | **GOOGL** | $282.54 | -0.71% | Stable 🔴 |
-| Tech | **NVDA** | $132.82 | +2.28% | Stable 🟢 |
-| Finance | **JPM** | $312.69 | +0.37% | Stable 🟢 |
-| Finance | **BAC** | $46.44 | -0.21% | ✅ Oversale 🔴 |
-| Finance | **GS** | $816.21 | +1.24% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,803.90 | +0.06% | Stable 🟢 |
-| Precious Metals | **SI=F** | $45.53 | +0.13% | Stable 🟢 |
-| Precious Metals | **GOLD** | $41.19 | +1.28% | Stable 🟢 |
-
