@@ -1,3 +1,31 @@
+### 📊 USA Market Update - 11/12/2026 09:01:31
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $621.81 | -0.19% | Stable 🔴 |
+| Military | **RTX** | $205.62 | +1.00% | Stable 🟢 |
+| Military | **NOC** | $572.13 | -0.30% | Stable 🔴 |
+| Energy | **XOM** | $163.31 | +0.35% | Stable 🟢 |
+| Energy | **CVX** | $212.37 | -0.04% | Stable 🔴 |
+| Energy | **COP** | $136.12 | -0.46% | Stable 🔴 |
+| Tech | **TSLA** | $349.02 | -4.30% | Stable 🔴 |
+| Tech | **AAPL** | $352.27 | -0.50% | Stable 🔴 |
+| Tech | **MSFT** | $457.89 | -3.98% | Stable 🔴 |
+| Tech | **GOOGL** | $282.54 | -0.71% | Stable 🔴 |
+| Tech | **NVDA** | $132.82 | +2.28% | Stable 🟢 |
+| Finance | **JPM** | $312.69 | +0.37% | ✅ Oversale 🟢 |
+| Finance | **BAC** | $46.44 | -0.21% | ✅ Oversale 🔴 |
+| Finance | **GS** | $816.21 | +1.24% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,677.20 | -3.28% | Stable 🔴 |
+| Precious Metals | **SI=F** | $42.76 | -5.94% | Stable 🔴 |
+| Precious Metals | **GOLD** | $41.19 | +1.28% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **
+----------------------------------------
+
 ### 📊 USA Market Update - 11/12/2026 08:01:39
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1026,3 @@ Here is your professional market analysis based on the latest data:
 | Tech | **NVDA** | $131.99 | +1.64% | Stable 🟢 |
 | Finance | **JPM** | $312.98 | +0.47% | Stable 🟢 |
 | Finance | **BAC** | $46.43 | -0.25% | ✅ Oversale 🔴 |
-| Finance | **GS** | $816.15 | +1.23% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,816.40 | +0.51% | Stable 🟢 |
-| Precious Metals | **SI=F** | $46.06 | +2.52% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.70 | +0.07% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-Here is your professional market analysis based on the provided data:
-
-* **Market Trend**: Capital is rotating defensively out of mega-cap Technology (led by sharp pullbacks in MSFT and TSLA) and flowing steadily into traditional safe-havens, including Energy, Precious Metals (Silver up 2.52%), and select Defense/Military stocks.
-* **Key Tickers to Watch**: **BAC (Bank of America)** is signaling an oversold condition at $46.43 despite a minor drop (-0.25%), presenting a potential value entry, while **NVDA** shows resilience with a +1.64% gain against the broader tech sell-off.
-* **Actionable Strategy**: Accumulate oversold financial and energy value plays on minor weakness while maintaining a defensive posture, and wait for stabilization before adding exposure to beaten-down tech giants.
-----------------------------------------
-
-### 📊 USA Market Update - 09/12/2026 23:01:29
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $621.08 | -0.31% | Stable 🔴 |
-| Military | **RTX** | $205.04 | +0.71% | Stable 🟢 |
-| Military | **NOC** | $572.64 | -0.21% | Stable 🔴 |
-| Energy | **XOM** | $163.51 | +0.47% | Stable 🟢 |
-| Energy | **CVX** | $212.74 | +0.14% | Stable 🟢 |
-| Energy | **COP** | $136.35 | -0.29% | Stable 🔴 |
-| Tech | **TSLA** | $357.68 | -1.92% | Stable 🔴 |
-| Tech | **AAPL** | $351.99 | -0.58% | Stable 🔴 |
-| Tech | **MSFT** | $460.90 | -3.35% | Stable 🔴 |
-| Tech | **GOOGL** | $282.28 | -0.80% | Stable 🔴 |
-| Tech | **NVDA** | $133.15 | +2.53% | Stable 🟢 |
-| Finance | **JPM** | $313.68 | +0.69% | Stable 🟢 |
-| Finance | **BAC** | $46.62 | +0.18% | ✅ Oversale 🟢 |
