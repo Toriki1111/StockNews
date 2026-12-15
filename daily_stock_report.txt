@@ -1,3 +1,36 @@
+### 📊 USA Market Update - 15/12/2026 22:01:35
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $612.64 | +0.38% | Stable 🟢 |
+| Military | **RTX** | $206.01 | +0.43% | Stable 🟢 |
+| Military | **NOC** | $577.84 | +0.58% | Stable 🟢 |
+| Energy | **XOM** | $149.87 | -0.90% | ✅ Oversale 🔴 |
+| Energy | **CVX** | $195.76 | -0.57% | ✅ Oversale 🔴 |
+| Energy | **COP** | $125.36 | +0.07% | ✅ Oversale 🟢 |
+| Tech | **TSLA** | $375.09 | +3.45% | Stable 🟢 |
+| Tech | **AAPL** | $331.01 | -0.50% | ✅ Oversale 🔴 |
+| Tech | **MSFT** | $430.97 | +0.65% | ✅ Oversale 🟢 |
+| Tech | **GOOGL** | $267.29 | +0.26% | Stable 🟢 |
+| Tech | **NVDA** | $122.79 | -0.67% | Stable 🔴 |
+| Finance | **JPM** | $292.20 | -0.64% | ✅ Oversale 🔴 |
+| Finance | **BAC** | $44.22 | -0.10% | ✅ Oversale 🔴 |
+| Finance | **GS** | $773.80 | -0.58% | ✅ Oversale 🔴 |
+| Precious Metals | **GC=F** | $3,724.20 | +0.94% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.42 | +4.06% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.13 | -0.29% | Stable 🔴 |
+
+
+*(AI Error 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+)*
+
+----------------------------------------
+
 ### 📊 USA Market Update - 15/12/2026 21:01:36
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,36 +1031,3 @@ Here is your professional market analysis based on the latest data:
 | Military | **NOC** | $568.49 | -0.95% | Stable 🔴 |
 | Energy | **XOM** | $152.54 | -5.26% | ✅ Oversale 🔴 |
 | Energy | **CVX** | $198.47 | -5.53% | ✅ Oversale 🔴 |
-| Energy | **COP** | $128.37 | -5.05% | ✅ Oversale 🔴 |
-| Tech | **TSLA** | $349.17 | +0.37% | Stable 🟢 |
-| Tech | **AAPL** | $338.65 | -0.81% | Stable 🔴 |
-| Tech | **MSFT** | $439.91 | -0.38% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $268.85 | -1.15% | Stable 🔴 |
-| Tech | **NVDA** | $127.53 | +1.56% | Stable 🟢 |
-| Finance | **JPM** | $302.90 | -0.09% | ✅ Oversale 🔴 |
-| Finance | **BAC** | $45.33 | +0.02% | ✅ Oversale 🟢 |
-| Finance | **GS** | $792.53 | +0.24% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,727.20 | -0.44% | Stable 🔴 |
-| Precious Metals | **SI=F** | $43.35 | +0.12% | Stable 🟢 |
-| Precious Metals | **GOLD** | $40.20 | +2.06% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-* **Market Trend**: Capital is aggressively exiting the Energy sector amid sharp systemic pullbacks exceeding 5%, while defensive positions remain mixed and technology shows isolated resilience.
-* **Key Tickers to Watch**: ExxonMobil (**XOM**) and Chevron (**CVX**) are flashing strong oversold signals with drops of -5.26% and -5.53%, presenting potential deep-value entry points.
-* **Actionable Strategy**: Begin scaling into fundamentally sound, oversold energy leaders like **XOM** and **CVX** using dollar-cost averaging, while maintaining tight stop-losses pending broader market stabilization.
-----------------------------------------
-
-### 📊 USA Market Update - 14/12/2026 12:01:30
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $610.34 | -1.30% | Stable 🔴 |
-| Military | **RTX** | $206.04 | +0.64% | Stable 🟢 |
-| Military | **NOC** | $568.49 | -0.95% | Stable 🔴 |
-| Energy | **XOM** | $152.54 | -5.26% | ✅ Oversale 🔴 |
-| Energy | **CVX** | $198.47 | -5.53% | ✅ Oversale 🔴 |
-| Energy | **COP** | $128.37 | -5.05% | ✅ Oversale 🔴 |
-| Tech | **TSLA** | $349.17 | +0.37% | Stable 🟢 |
-| Tech | **AAPL** | $338.65 | -0.81% | Stable 🔴 |
