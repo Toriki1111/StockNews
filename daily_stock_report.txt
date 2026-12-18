@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 18/12/2026 08:01:26
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $578.30 | -1.69% | Stable 🔴 |
+| Military | **RTX** | $196.61 | -1.52% | Stable 🔴 |
+| Military | **NOC** | $544.36 | -2.52% | Stable 🔴 |
+| Energy | **XOM** | $146.90 | +0.18% | ✅ Oversale 🟢 |
+| Energy | **CVX** | $192.81 | +0.73% | ✅ Oversale 🟢 |
+| Energy | **COP** | $123.54 | +0.41% | ✅ Oversale 🟢 |
+| Tech | **TSLA** | $363.56 | -0.72% | Stable 🔴 |
+| Tech | **AAPL** | $326.57 | -0.34% | ✅ Oversale 🔴 |
+| Tech | **MSFT** | $422.29 | +0.00% | ✅ Oversale 🟢 |
+| Tech | **GOOGL** | $266.00 | +1.31% | Stable 🟢 |
+| Tech | **NVDA** | $123.28 | +3.41% | Stable 🟢 |
+| Finance | **JPM** | $292.01 | +0.55% | ✅ Oversale 🟢 |
+| Finance | **BAC** | $44.78 | +1.29% | ✅ Oversale 🟢 |
+| Finance | **GS** | $792.94 | +2.48% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,711.40 | +2.00% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.46 | +5.02% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.68 | +0.32% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating out of the Military sector (-1.52% to -2.52%) and defensive tech, flowing heavily into Precious Metals (Silver up 5.02%, Gold futures up 2.00%) and select high-beta Tech like NVDA (+3.41%), signaling a blend of safe-haven demand and growth momentum.
+2. **Key Tickers to Watch**: **SI=F** (Silver Futures) is surging +5.02% to $43.46, showing massive upside momentum, while **NOC** (-2.52%) faces sustained downward pressure in the defense space, presenting a notable pullback.
+3. **Actionable Strategy**: Accumulate oversold Energy assets (XOM, CVX) and quality Tech dips (AAPL) tagged as oversold, while riding the momentum in Precious Metals; consider taking partial profits on recent rallies like GS and NVDA.
+----------------------------------------
+
 ### 📊 USA Market Update - 18/12/2026 07:02:07
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis based on the December 17, 2026 data:
 | Finance | **JPM** | $289.80 | -0.21% | ✅ Oversale 🔴 |
 | Finance | **BAC** | $44.19 | -0.06% | ✅ Oversale 🔴 |
 | Finance | **GS** | $781.85 | +1.05% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,646.90 | -2.44% | Stable 🔴 |
-| Precious Metals | **SI=F** | $41.89 | -2.44% | Stable 🔴 |
-| Precious Metals | **GOLD** | $37.32 | -0.64% | Stable 🔴 |
-
-
-*(AI Error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-)*
-
-----------------------------------------
-
-### 📊 USA Market Update - 16/12/2026 22:01:41
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $577.67 | -1.79% | Stable 🔴 |
-| Military | **RTX** | $196.57 | -1.55% | Stable 🔴 |
-| Military | **NOC** | $545.08 | -2.39% | Stable 🔴 |
-| Energy | **XOM** | $146.40 | -0.15% | ✅ Oversale 🔴 |
-| Energy | **CVX** | $191.23 | -0.10% | ✅ Oversale 🔴 |
-| Energy | **COP** | $122.67 | -0.30% | ✅ Oversale 🔴 |
-| Tech | **TSLA** | $363.87 | -0.63% | Stable 🔴 |
-| Tech | **AAPL** | $324.17 | -1.07% | ✅ Oversale 🔴 |
-| Tech | **MSFT** | $420.50 | -0.42% | ✅ Oversale 🔴 |
-| Tech | **GOOGL** | $260.71 | -0.71% | Stable 🔴 |
-| Tech | **NVDA** | $121.37 | +1.80% | Stable 🟢 |
