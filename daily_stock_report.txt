@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 21/12/2026 11:01:34
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $601.16 | +3.18% | Stable 🟢 |
+| Military | **RTX** | $201.70 | +2.60% | Stable 🟢 |
+| Military | **NOC** | $560.67 | +2.55% | Stable 🟢 |
+| Energy | **XOM** | $154.31 | +2.78% | Stable 🟢 |
+| Energy | **CVX** | $200.57 | +1.95% | Stable 🟢 |
+| Energy | **COP** | $129.81 | +2.16% | Stable 🟢 |
+| Tech | **TSLA** | $393.33 | +4.60% | Stable 🟢 |
+| Tech | **AAPL** | $337.76 | +2.75% | Stable 🟢 |
+| Tech | **MSFT** | $452.15 | +2.95% | Stable 🟢 |
+| Tech | **GOOGL** | $282.49 | +0.92% | Stable 🟢 |
+| Tech | **NVDA** | $141.22 | +2.50% | Stable 🟢 |
+| Finance | **JPM** | $304.23 | +1.11% | Stable 🟢 |
+| Finance | **BAC** | $46.56 | +0.98% | Stable 🟢 |
+| Finance | **GS** | $822.92 | +1.03% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,671.70 | -0.17% | Stable 🔴 |
+| Precious Metals | **SI=F** | $43.21 | +1.09% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.71 | +0.21% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is aggressively rotating into growth and defensive sectors, led by strong broad-based gains in Tech and Military stocks, while Precious Metals show mild consolidation.
+2. **Key Tickers to Watch**: TSLA is surging (+4.60%) with strong momentum testing local highs, while LMT (+3.18%) leads a robust defense rally driven by sustained sector demand.
+3. **Actionable Strategy**: Accumulate high-beta Tech on minor intraday pullbacks and maintain overweight positions in Military equities, while using trailing stop-losses to protect recent gains.
+----------------------------------------
+
 ### 📊 USA Market Update - 21/12/2026 10:01:32
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis based on the provided data:
 ### AI Financial Advisor:
 
 * **
-----------------------------------------
-
-### 📊 USA Market Update - 20/12/2026 01:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $601.16 | +3.18% | Stable 🟢 |
-| Military | **RTX** | $201.70 | +2.60% | Stable 🟢 |
-| Military | **NOC** | $560.67 | +2.55% | Stable 🟢 |
-| Energy | **XOM** | $154.31 | +2.78% | Stable 🟢 |
-| Energy | **CVX** | $200.57 | +1.95% | Stable 🟢 |
-| Energy | **COP** | $129.81 | +2.16% | Stable 🟢 |
-| Tech | **TSLA** | $393.33 | +4.60% | Stable 🟢 |
-| Tech | **AAPL** | $337.76 | +2.75% | Stable 🟢 |
-| Tech | **MSFT** | $452.15 | +2.95% | Stable 🟢 |
-| Tech | **GOOGL** | $282.49 | +0.92% | Stable 🟢 |
-| Tech | **NVDA** | $141.22 | +2.50% | Stable 🟢 |
-| Finance | **JPM** | $304.23 | +1.11% | Stable 🟢 |
-| Finance | **BAC** | $46.56 | +0.98% | Stable 🟢 |
-| Finance | **GS** | $822.92 | +1.03% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,677.90 | -1.52% | Stable 🔴 |
-| Precious Metals | **SI=F** | $42.75 | -1.33% | Stable 🔴 |
-| Precious Metals | **GOLD** | $37.71 | +0.21% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is actively rotating into growth and defensive sectors, with strong bullish momentum in Tech (led by TSLA up 4.60%) and Military assets, while Precious Metals face minor profit-taking.
-2. **Key Tickers to Watch**: Tesla (**TSLA**) shows strong upside momentum surging +4.60% to $393.33, signaling aggressive buyer interest, whereas Gold Futures (**GC=F**) are pulling back -1.52% to $3,677.90 as investors pivot toward risk-on equities.
-3. **Actionable Strategy**: Accumulate high-performing Tech and Defense equities on minor intraday pullbacks while holding off on new Precious Metals entries until the current downward correction stabilizes.
