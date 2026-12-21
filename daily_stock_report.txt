@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 21/12/2026 07:01:39
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $601.16 | +3.18% | Stable 🟢 |
+| Military | **RTX** | $201.70 | +2.60% | Stable 🟢 |
+| Military | **NOC** | $560.67 | +2.55% | Stable 🟢 |
+| Energy | **XOM** | $154.31 | +2.78% | Stable 🟢 |
+| Energy | **CVX** | $200.57 | +1.95% | Stable 🟢 |
+| Energy | **COP** | $129.81 | +2.16% | Stable 🟢 |
+| Tech | **TSLA** | $393.33 | +4.60% | Stable 🟢 |
+| Tech | **AAPL** | $337.76 | +2.75% | Stable 🟢 |
+| Tech | **MSFT** | $452.15 | +2.95% | Stable 🟢 |
+| Tech | **GOOGL** | $282.49 | +0.92% | Stable 🟢 |
+| Tech | **NVDA** | $141.22 | +2.50% | Stable 🟢 |
+| Finance | **JPM** | $304.23 | +1.11% | Stable 🟢 |
+| Finance | **BAC** | $46.56 | +0.98% | Stable 🟢 |
+| Finance | **GS** | $822.92 | +1.03% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,691.60 | +0.37% | Stable 🟢 |
+| Precious Metals | **SI=F** | $43.56 | +1.92% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.71 | +0.21% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is flowing heavily into cyclical and growth sectors, led by robust gains in Military and Energy stocks alongside high-beta Tech names, reflecting strong risk-on sentiment.
+* **Key Tickers to Watch**: TSLA is surging +4.60% to $393.33, showing powerful upward momentum, while LMT (+3.18% to $601.16) is leading a broad-based rally across defense equities.
+* **Actionable Strategy**: Accumulate market leaders on minor intraday pullbacks while trailing stop losses tightly, as widespread green across all sectors signals a potential overbought condition in the near term.
+----------------------------------------
+
 ### 📊 USA Market Update - 21/12/2026 06:01:37
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -996,35 +1026,5 @@ Here is your professional market analysis based on the provided data:
 1. **Market Trend**: Capital is aggressively rotating into growth and defensive sectors, with Tech (led by TSLA +4.60%) and Military/Energy seeing robust broad-based gains, while Precious Metals face profit-taking pressure.
 2. **Key Tickers to Watch**: TSLA is exhibiting strong upside momentum with a significant +4.60% surge to $393.33, signaling aggressive buyer accumulation, whereas Gold futures (GC=F) are pulling back -1.52% to $3,677.90 as safe-haven demand temporarily cools.
 3. **Actionable Strategy**: Accumulate high-beta tech leaders on intraday pullbacks while maintaining a cautious stance on precious metals until stabilization is confirmed at current support levels.
-----------------------------------------
-
-### 📊 USA Market Update - 19/12/2026 21:01:46
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $601.16 | +3.18% | Stable 🟢 |
-| Military | **RTX** | $201.70 | +2.60% | Stable 🟢 |
-| Military | **NOC** | $560.67 | +2.55% | Stable 🟢 |
-| Energy | **XOM** | $154.31 | +2.78% | Stable 🟢 |
-| Energy | **CVX** | $200.57 | +1.95% | Stable 🟢 |
-| Energy | **COP** | $129.81 | +2.16% | Stable 🟢 |
-| Tech | **TSLA** | $393.33 | +4.60% | Stable 🟢 |
-| Tech | **AAPL** | $337.76 | +2.75% | Stable 🟢 |
-| Tech | **MSFT** | $452.15 | +2.95% | Stable 🟢 |
-| Tech | **GOOGL** | $282.49 | +0.92% | Stable 🟢 |
-| Tech | **NVDA** | $141.22 | +2.50% | Stable 🟢 |
-| Finance | **JPM** | $304.23 | +1.11% | Stable 🟢 |
-| Finance | **BAC** | $46.56 | +0.98% | Stable 🟢 |
-| Finance | **GS** | $822.92 | +1.03% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,677.90 | -1.52% | Stable 🔴 |
-| Precious Metals | **SI=F** | $42.75 | -1.33% | Stable 🔴 |
-| Precious Metals | **GOLD** | $37.71 | +0.21% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is aggressively rotating into growth and defensive sectors, with Tech (led by TSLA at +4.60%) and Military stocks surging, while Precious Metals face profit-taking (-1.52% in Gold futures).
-2. **Key Tickers to Watch**: Tesla (**TSLA**, $393.33) is experiencing a powerful momentum surge (+4.60%), while Gold Futures (**GC=F**, $3,677.90) warrant close monitoring as they test a pullback amid broader risk-on sentiment.
-3. **Actionable Strategy**: Accumulate high-beta tech leaders on minor intraday dips and lock in partial profits on recent precious metals longs until support levels are firmly re-established.
 ----------------------------------------
 
