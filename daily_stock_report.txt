@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 22/12/2026 16:01:38
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $609.81 | +1.44% | Stable 🟢 |
+| Military | **RTX** | $205.41 | +1.84% | Stable 🟢 |
+| Military | **NOC** | $566.83 | +1.10% | Stable 🟢 |
+| Energy | **XOM** | $155.90 | +1.03% | Stable 🟢 |
+| Energy | **CVX** | $204.29 | +1.85% | Stable 🟢 |
+| Energy | **COP** | $132.37 | +1.97% | Stable 🟢 |
+| Tech | **TSLA** | $391.54 | -0.46% | Stable 🔴 |
+| Tech | **AAPL** | $342.01 | +1.26% | Stable 🟢 |
+| Tech | **MSFT** | $458.76 | +1.46% | Stable 🟢 |
+| Tech | **GOOGL** | $290.16 | +2.72% | Stable 🟢 |
+| Tech | **NVDA** | $141.44 | +0.16% | Stable 🟢 |
+| Finance | **JPM** | $305.93 | +0.56% | Stable 🟢 |
+| Finance | **BAC** | $46.90 | +0.73% | Stable 🟢 |
+| Finance | **GS** | $820.70 | -0.27% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,611.60 | -0.67% | Stable 🔴 |
+| Precious Metals | **SI=F** | $41.46 | -1.11% | Stable 🔴 |
+| Precious Metals | **GOLD** | $37.67 | -0.11% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis based on the provided data:
+
+*   **Market Trend**: Capital is broadly rotating into cyclical and defensive assets, with strong positive momentum across Military, Energy, and most Tech sectors, while Precious Metals face consistent selling pressure.
+*   **Key Tickers to Watch**: **GOOGL** (+2.72%) leads the session with a strong upside surge showing robust buying interest, whereas **SI=F** (-1.11%) marks a notable drop, signaling continued short-term weakness in silver.
+*   **Actionable Strategy**: Accumulate leading large-cap Tech (GOOGL, MSFT) and stable Energy assets on minor pullbacks, while strictly utilizing stop-losses on existing Precious Metals positions until downward momentum reverses.
+----------------------------------------
+
 ### 📊 USA Market Update - 22/12/2026 15:01:31
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,36 +1030,3 @@ As your International Financial Advisor, here is my concise analysis of the curr
 ---
 ### AI Financial Advisor:
 
-* **Market Trend**: Capital is flowing heavily into cyclical and growth sectors, led by robust gains in Military and Energy stocks alongside high-beta Tech names, reflecting strong risk-on sentiment.
-* **Key Tickers to Watch**: TSLA is surging +4.60% to $393.33, showing powerful upward momentum, while LMT (+3.18% to $601.16) is leading a broad-based rally across defense equities.
-* **Actionable Strategy**: Accumulate market leaders on minor intraday pullbacks while trailing stop losses tightly, as widespread green across all sectors signals a potential overbought condition in the near term.
-----------------------------------------
-
-### 📊 USA Market Update - 21/12/2026 06:01:37
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $601.16 | +3.18% | Stable 🟢 |
-| Military | **RTX** | $201.70 | +2.60% | Stable 🟢 |
-| Military | **NOC** | $560.67 | +2.55% | Stable 🟢 |
-| Energy | **XOM** | $154.31 | +2.78% | Stable 🟢 |
-| Energy | **CVX** | $200.57 | +1.95% | Stable 🟢 |
-| Energy | **COP** | $129.81 | +2.16% | Stable 🟢 |
-| Tech | **TSLA** | $393.33 | +4.60% | Stable 🟢 |
-| Tech | **AAPL** | $337.76 | +2.75% | Stable 🟢 |
-| Tech | **MSFT** | $452.15 | +2.95% | Stable 🟢 |
-| Tech | **GOOGL** | $282.49 | +0.92% | Stable 🟢 |
-| Tech | **NVDA** | $141.22 | +2.50% | Stable 🟢 |
-| Finance | **JPM** | $304.23 | +1.11% | Stable 🟢 |
-| Finance | **BAC** | $46.56 | +0.98% | Stable 🟢 |
-| Finance | **GS** | $822.92 | +1.03% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,677.90 | -1.52% | Stable 🔴 |
-| Precious Metals | **SI=F** | $43.14 | -0.42% | Stable 🔴 |
-| Precious Metals | **GOLD** | $37.71 | +0.21% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-* **Market Trend**: Capital is aggressively rotating into growth and defensive sectors, evidenced by broad-based gains across Tech, Energy, and Military stocks, while safe-haven Precious Metals experience mild profit-taking.
-* **Key Tickers to Watch**: TSLA leads the momentum surge with a strong +4.60% rally toward $393.33, indicating high-beta bullish continuation, whereas gold futures (GC=F) pull back -1.52% to $3,677.90, testing key support levels.
-* **Actionable Strategy**: Accumulate market leaders on minor intraday pullbacks while tightening trailing stop losses, and use the dip in precious metals to selectively scale into long-term hedge positions.
