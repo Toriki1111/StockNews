@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 23/12/2026 08:01:28
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $609.81 | +1.44% | Stable 🟢 |
+| Military | **RTX** | $205.41 | +1.84% | Stable 🟢 |
+| Military | **NOC** | $566.83 | +1.10% | Stable 🟢 |
+| Energy | **XOM** | $155.90 | +1.03% | Stable 🟢 |
+| Energy | **CVX** | $204.29 | +1.85% | Stable 🟢 |
+| Energy | **COP** | $132.37 | +1.97% | Stable 🟢 |
+| Tech | **TSLA** | $391.54 | -0.46% | Stable 🔴 |
+| Tech | **AAPL** | $342.01 | +1.26% | Stable 🟢 |
+| Tech | **MSFT** | $458.76 | +1.46% | Stable 🟢 |
+| Tech | **GOOGL** | $290.16 | +2.72% | Stable 🟢 |
+| Tech | **NVDA** | $141.44 | +0.16% | Stable 🟢 |
+| Finance | **JPM** | $305.93 | +0.56% | Stable 🟢 |
+| Finance | **BAC** | $46.90 | +0.73% | Stable 🟢 |
+| Finance | **GS** | $820.70 | -0.27% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,620.50 | -0.42% | Stable 🔴 |
+| Precious Metals | **SI=F** | $41.75 | -0.42% | Stable 🔴 |
+| Precious Metals | **GOLD** | $37.67 | -0.11% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is actively flowing into traditional defensive sectors—specifically Energy and Military—while Mega-cap Tech shows selective strength, reflecting a balanced risk-on sentiment heading into the session.
+* **Key Tickers to Watch**: GOOGL leads the tech advance with a strong +2.72% surge reflecting robust momentum, whereas GS shows minor weakness (-0.27%) near its elevated $820.70 valuation, signaling potential consolidation.
+* **Actionable Strategy**: Accumulate quality Energy (e.g., COP, CVX) and Military names on minor intraday dips while locking in partial profits on overextended tech holdings.
+----------------------------------------
+
 ### 📊 USA Market Update - 23/12/2026 07:01:39
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis:
 ### 📊 USA Market Update - 21/12/2026 22:01:41
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $608.68 | +1.25% | Stable 🟢 |
-| Military | **RTX** | $204.20 | +1.24% | Stable 🟢 |
-| Military | **NOC** | $569.93 | +1.65% | Stable 🟢 |
-| Energy | **XOM** | $155.18 | +0.56% | Stable 🟢 |
-| Energy | **CVX** | $202.51 | +0.97% | Stable 🟢 |
-| Energy | **COP** | $131.52 | +1.32% | Stable 🟢 |
-| Tech | **TSLA** | $395.23 | +0.48% | Stable 🟢 |
-| Tech | **AAPL** | $340.24 | +0.74% | Stable 🟢 |
-| Tech | **MSFT** | $461.95 | +2.17% | Stable 🟢 |
-| Tech | **GOOGL** | $293.51 | +3.90% | Stable 🟢 |
-| Tech | **NVDA** | $141.43 | +0.15% | Stable 🟢 |
-| Finance | **JPM** | $304.21 | -0.01% | Stable 🔴 |
-| Finance | **BAC** | $46.65 | +0.20% | Stable 🟢 |
-| Finance | **GS** | $820.51 | -0.29% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,651.40 | -0.72% | Stable 🔴 |
-| Precious Metals | **SI=F** | $42.45 | -0.69% | Stable 🔴 |
-| Precious Metals | **GOLD** | $37.81 | +0.25% | Stable 🟢 |
-
-
-*(AI Error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-)*
-
-----------------------------------------
-
