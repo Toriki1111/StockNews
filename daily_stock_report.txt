@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 24/12/2026 06:01:42
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $620.56 | +1.76% | Stable 🟢 |
+| Military | **RTX** | $209.39 | +1.94% | Stable 🟢 |
+| Military | **NOC** | $578.61 | +2.08% | Stable 🟢 |
+| Energy | **XOM** | $159.18 | +2.10% | Stable 🟢 |
+| Energy | **CVX** | $208.50 | +2.06% | Stable 🟢 |
+| Energy | **COP** | $135.37 | +2.27% | Stable 🟢 |
+| Tech | **TSLA** | $394.02 | +0.63% | Stable 🟢 |
+| Tech | **AAPL** | $342.43 | +0.12% | Stable 🟢 |
+| Tech | **MSFT** | $460.21 | +0.32% | Stable 🟢 |
+| Tech | **GOOGL** | $289.42 | -0.26% | Stable 🔴 |
+| Tech | **NVDA** | $140.81 | -0.45% | Stable 🔴 |
+| Finance | **JPM** | $308.99 | +1.00% | Stable 🟢 |
+| Finance | **BAC** | $46.89 | -0.02% | Stable 🔴 |
+| Finance | **GS** | $815.61 | -0.62% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,641.40 | +0.95% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.29 | +3.20% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.92 | +0.66% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis report:
+
+1. **Market Trend**: Capital is aggressively rotating into defensive and hard-asset sectors, with strong capital inflows lifting Military (+1.76% to +2.08%), Energy (+2.06% to +2.27%), and Precious Metals (Silver up 3.20%), while Tech and Finance show mixed, subdued momentum.
+2. **Key Tickers to Watch**: Silver (**SI=F**) surged +3.20% to $42.29, signaling strong bullish momentum in precious metals, while **NVDA** dipped -0.45% to $140.81 amid ongoing consolidation in mega-cap technology.
+3. **Actionable Strategy**: Accumulate high-grade Energy and Precious Metals to capitalize on current defensive strength, while initiating a wait-and-watch approach for lagging Tech tickers until clearer reversal signals emerge.
+----------------------------------------
+
 ### 📊 USA Market Update - 24/12/2026 05:01:34
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1030,3 @@ As a professional International Financial Advisor, here is my concise market ana
 
 
 *(Connection Error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15))*
-
-----------------------------------------
-
-### 📊 USA Market Update - 22/12/2026 20:01:29
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $609.81 | +1.44% | Stable 🟢 |
-| Military | **RTX** | $205.41 | +1.84% | Stable 🟢 |
-| Military | **NOC** | $566.83 | +1.10% | Stable 🟢 |
-| Energy | **XOM** | $155.90 | +1.03% | Stable 🟢 |
-| Energy | **CVX** | $204.29 | +1.85% | Stable 🟢 |
-| Energy | **COP** | $132.37 | +1.97% | Stable 🟢 |
-| Tech | **TSLA** | $391.54 | -0.46% | Stable 🔴 |
-| Tech | **AAPL** | $342.01 | +1.26% | Stable 🟢 |
-| Tech | **MSFT** | $458.76 | +1.46% | Stable 🟢 |
-| Tech | **GOOGL** | $290.16 | +2.72% | Stable 🟢 |
-| Tech | **NVDA** | $141.44 | +0.16% | Stable 🟢 |
-| Finance | **JPM** | $305.93 | +0.56% | Stable 🟢 |
-| Finance | **BAC** | $46.90 | +0.73% | Stable 🟢 |
-| Finance | **GS** | $820.70 | -0.27% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,594.60 | -1.14% | Stable 🔴 |
-| Precious Metals | **SI=F** | $41.04 | -2.11% | Stable 🔴 |
-| Precious Metals | **GOLD** | $37.67 | -0.11% | Stable 🔴 |
-
-
-*(Connection Error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15))*
-
-----------------------------------------
-
-### 📊 USA Market Update - 22/12/2026 19:01:38
