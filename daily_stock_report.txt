@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 24/12/2026 20:01:53
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $620.56 | +0.95% | Stable 🟢 |
+| Military | **RTX** | $209.39 | +1.23% | Stable 🟢 |
+| Military | **NOC** | $578.61 | +0.21% | Stable 🟢 |
+| Energy | **XOM** | $159.18 | +0.32% | Stable 🟢 |
+| Energy | **CVX** | $208.50 | +0.10% | Stable 🟢 |
+| Energy | **COP** | $135.37 | +0.10% | Stable 🟢 |
+| Tech | **TSLA** | $394.02 | +0.47% | Stable 🟢 |
+| Tech | **AAPL** | $342.43 | +0.26% | Stable 🟢 |
+| Tech | **MSFT** | $460.21 | +0.28% | Stable 🟢 |
+| Tech | **GOOGL** | $289.42 | -0.17% | Stable 🔴 |
+| Tech | **NVDA** | $140.81 | +4.36% | Stable 🟢 |
+| Finance | **JPM** | $308.99 | +0.48% | Stable 🟢 |
+| Finance | **BAC** | $46.89 | +0.77% | Stable 🟢 |
+| Finance | **GS** | $815.61 | +0.51% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,651.60 | +0.91% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.62 | +2.78% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.92 | +1.12% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is broadly rotating into risk-on growth and commodities, heavily favoring the Technology and Precious Metals sectors. Meanwhile, defensive sectors like Energy and Finance show muted, stable gains, indicating a mildly bullish risk appetite.
+* **Key Tickers to Watch**: NVDA (+4.36%) and SI=F (+2.78%) are key outperformers exhibiting strong momentum surges, driven by aggressive buying pressure in high-growth tech and industrial precious metals.
+* **Actionable Strategy**: Accumulate high-momentum leaders on minor intraday pullbacks while maintaining trailing stop losses to lock in profits ahead of year-end holiday volatility.
+----------------------------------------
+
 ### 📊 USA Market Update - 24/12/2026 19:01:41
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis based on the data for December 23, 202
 | Tech | **NVDA** | $141.44 | +0.16% | Stable 🟢 |
 | Finance | **JPM** | $305.93 | +0.56% | Stable 🟢 |
 | Finance | **BAC** | $46.90 | +0.73% | Stable 🟢 |
-| Finance | **GS** | $820.70 | -0.27% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,613.20 | +0.16% | Stable 🟢 |
-| Precious Metals | **SI=F** | $41.41 | +1.06% | Stable 🟢 |
-| Precious Metals | **GOLD** | $37.67 | -0.11% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-As a professional International Financial Advisor, here is my concise market analysis for the upcoming session:
-
-* **Market Trend**: Capital is decisively flowing into cyclical and defensive sectors, with broad-based gains led by Energy (up ~1% to ~2%) and Military stocks, while Tech shows mild divergence and selective weakness.
-* **Key Tickers to Watch**: **GOOGL** stands out with a strong momentum surge (+2.72% to $290.16), while **TSLA** warrants caution following a mild pullback (-0.46% to $391.54) that tests near-term support levels.
-* **Actionable Strategy**: Accumulate quality energy and defense equities on minor intraday dips, but maintain tight stop-losses on high-beta tech holdings until broader market consolidation confirms a clearer directional breakout.
-----------------------------------------
-
-### 📊 USA Market Update - 23/12/2026 10:01:38
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $609.81 | +1.44% | Stable 🟢 |
-| Military | **RTX** | $205.41 | +1.84% | Stable 🟢 |
-| Military | **NOC** | $566.83 | +1.10% | Stable 🟢 |
-| Energy | **XOM** | $155.90 | +1.03% | Stable 🟢 |
-| Energy | **CVX** | $204.29 | +1.85% | Stable 🟢 |
-| Energy | **COP** | $132.37 | +1.97% | Stable 🟢 |
-| Tech | **TSLA** | $391.54 | -0.46% | Stable 🔴 |
-| Tech | **AAPL** | $342.01 | +1.26% | Stable 🟢 |
-| Tech | **MSFT** | $458.76 | +1.46% | Stable 🟢 |
-| Tech | **GOOGL** | $290.16 | +2.72% | Stable 🟢 |
-| Tech | **NVDA** | $141.44 | +0.16% | Stable 🟢 |
