@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 26/12/2026 04:01:35
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
+| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
+| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
+| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
+| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
+| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
+| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
+| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
+| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
+| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
+| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
+| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
+| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
+| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.42 | +2.32% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is flowing broadly into defensive and cyclical assets, with solid green across Military, Energy, Finance, and Precious Metals, while Tech shows mild mixed consolidation led by Tesla.
+* **Key Tickers to Watch**: Silver (**SI=F**) stands out with a notable +2.32% surge reflecting strong momentum in precious metals, while Apple (**AAPL**) gains +0.95% on steady volume near its $345 resistance level.
+* **Actionable Strategy**: Accumulate quality large-cap tech on minor pullbacks and maintain overweight positions in precious metals and defense stocks to hedge against ongoing macro uncertainty.
+----------------------------------------
+
 ### 📊 USA Market Update - 26/12/2026 03:01:29
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -996,35 +1026,5 @@ Here is your
 1. **Market Trend**: Capital is rotating steadily into growth and hard assets, evidenced by strong outperformance in high-beta technology and safe-haven precious metals.
 2. **Key Tickers to Watch**: NVDA surged +4.36% on heavy momentum, while silver futures (SI=F) rallied +2.80%, indicating aggressive buying pressure in both AI hardware and industrial-demand metals.
 3. **Actionable Strategy**: Accumulate market leaders on minor intraday pullbacks while trailing stop-losses tightly to protect gains amid thin holiday liquidity.
-----------------------------------------
-
-### 📊 USA Market Update - 24/12/2026 18:01:29
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $620.56 | +0.95% | Stable 🟢 |
-| Military | **RTX** | $209.39 | +1.23% | Stable 🟢 |
-| Military | **NOC** | $578.61 | +0.21% | Stable 🟢 |
-| Energy | **XOM** | $159.18 | +0.32% | Stable 🟢 |
-| Energy | **CVX** | $208.50 | +0.10% | Stable 🟢 |
-| Energy | **COP** | $135.37 | +0.10% | Stable 🟢 |
-| Tech | **TSLA** | $394.02 | +0.47% | Stable 🟢 |
-| Tech | **AAPL** | $342.43 | +0.26% | Stable 🟢 |
-| Tech | **MSFT** | $460.21 | +0.28% | Stable 🟢 |
-| Tech | **GOOGL** | $289.42 | -0.17% | Stable 🔴 |
-| Tech | **NVDA** | $140.81 | +4.36% | Stable 🟢 |
-| Finance | **JPM** | $308.99 | +0.48% | Stable 🟢 |
-| Finance | **BAC** | $46.89 | +0.77% | Stable 🟢 |
-| Finance | **GS** | $815.61 | +0.51% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,663.70 | +1.25% | Stable 🟢 |
-| Precious Metals | **SI=F** | $42.73 | +3.06% | Stable 🟢 |
-| Precious Metals | **GOLD** | $37.92 | +1.12% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-* **Market Trend**: Capital is flowing heavily into cyclical and defensive assets, led by strong outperformance in semiconductor technology and aggressive buying across precious metals.
-* **Key Tickers to Watch**: NVDA surged +4.36% on strong momentum, while SI=F (Silver) rallied +3.06%, reflecting aggressive speculative inflows into high-beta tech and safe-haven commodities.
-*
 ----------------------------------------
 
