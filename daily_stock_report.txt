@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 25/12/2026 08:01:21
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $620.56 | +0.95% | Stable 🟢 |
+| Military | **RTX** | $209.39 | +1.23% | Stable 🟢 |
+| Military | **NOC** | $578.61 | +0.21% | Stable 🟢 |
+| Energy | **XOM** | $159.18 | +0.32% | Stable 🟢 |
+| Energy | **CVX** | $208.50 | +0.10% | Stable 🟢 |
+| Energy | **COP** | $135.37 | +0.10% | Stable 🟢 |
+| Tech | **TSLA** | $394.02 | +0.47% | Stable 🟢 |
+| Tech | **AAPL** | $342.43 | +0.26% | Stable 🟢 |
+| Tech | **MSFT** | $460.21 | +0.28% | Stable 🟢 |
+| Tech | **GOOGL** | $289.42 | -0.17% | Stable 🔴 |
+| Tech | **NVDA** | $140.81 | +4.36% | Stable 🟢 |
+| Finance | **JPM** | $308.99 | +0.48% | Stable 🟢 |
+| Finance | **BAC** | $46.89 | +0.77% | Stable 🟢 |
+| Finance | **GS** | $815.61 | +0.51% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.75 | +3.12% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.92 | +1.12% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is flowing steadily into defensive sectors, with notable outperformance and strong momentum concentrated in high-beta technology and precious metals.
+2. **Key Tickers to Watch**: NVDA surged +4.36% on strong buying volume, while SI=F jumped +3.12%, signaling aggressive bullish continuation in both artificial intelligence hardware and silver. 
+3. **Actionable Strategy**: Accumulate leading tech and precious metal positions on minor intraday pullbacks while maintaining strict stop-losses to protect gains against potential holiday-period volatility.
+----------------------------------------
+
 ### 📊 USA Market Update - 25/12/2026 07:01:31
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis based on the provided data:
 
 
 *(AI Error 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-)*
-
-----------------------------------------
-
-### 📊 USA Market Update - 23/12/2026 22:01:39
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $621.11 | +1.85% | Stable 🟢 |
-| Military | **RTX** | $208.21 | +1.36% | Stable 🟢 |
-| Military | **NOC** | $581.24 | +2.54% | Stable 🟢 |
-| Energy | **XOM** | $158.66 | +1.77% | Stable 🟢 |
-| Energy | **CVX** | $208.42 | +2.02% | Stable 🟢 |
-| Energy | **COP** | $135.48 | +2.35% | Stable 🟢 |
-| Tech | **TSLA** | $386.98 | -1.16% | Stable 🔴 |
-| Tech | **AAPL** | $342.28 | +0.08% | Stable 🟢 |
-| Tech | **MSFT** | $459.01 | +0.05% | Stable 🟢 |
-| Tech | **GOOGL** | $289.72 | -0.15% | Stable 🔴 |
-| Tech | **NVDA** | $136.32 | -3.62% | Stable 🔴 |
-| Finance | **JPM** | $308.44 | +0.82% | Stable 🟢 |
-| Finance | **BAC** | $46.72 | -0.37% | Stable 🔴 |
-| Finance | **GS** | $812.19 | -1.04% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,596.50 | -0.30% | Stable 🔴 |
-| Precious Metals | **SI=F** | $41.15 | +0.41% | Stable 🟢 |
-| Precious Metals | **GOLD** | $37.85 | +0.48% | Stable 🟢 |
