@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 25/12/2026 11:01:30
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
+| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
+| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
+| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
+| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
+| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
+| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
+| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
+| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
+| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
+| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
+| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
+| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
+| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.75 | +3.12% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+As a professional International Financial Advisor, here is my concise analysis of the USA market data:
+
+* **Market Trend**: Capital is flowing steadily into defensive and growth sectors alike, led
+----------------------------------------
+
 ### 📊 USA Market Update - 25/12/2026 10:01:30
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis:
     "status": "UNAVAILABLE"
   }
 }
-)*
-
-----------------------------------------
-
-### 📊 USA Market Update - 24/12/2026 01:01:35
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $620.53 | +1.76% | Stable 🟢 |
-| Military | **RTX** | $208.07 | +1.30% | Stable 🟢 |
-| Military | **NOC** | $580.74 | +2.45% | Stable 🟢 |
-| Energy | **XOM** | $159.32 | +2.19% | Stable 🟢 |
-| Energy | **CVX** | $208.75 | +2.18% | Stable 🟢 |
-| Energy | **COP** | $135.69 | +2.51% | Stable 🟢 |
-| Tech | **TSLA** | $394.37 | +0.72% | Stable 🟢 |
-| Tech | **AAPL** | $341.89 | -0.04% | Stable 🔴 |
-| Tech | **MSFT** | $458.24 | -0.11% | Stable 🔴 |
-| Tech | **GOOGL** | $288.70 | -0.50% | Stable 🔴 |
-| Tech | **NVDA** | $138.41 | -2.14% | Stable 🔴 |
-| Finance | **JPM** | $308.77 | +0.93% | Stable 🟢 |
-| Finance | **BAC** | $46.83 | -0.15% | Stable 🔴 |
-| Finance | **GS** | $809.78 | -1.33% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,623.80 | +0.46% | Stable 🟢 |
-| Precious Metals | **SI=F** | $41.90 | +2.26% | Stable 🟢 |
-| Precious Metals | **GOLD** | $37.85 | +0.48% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-Here is your professional market analysis based on the provided data:
