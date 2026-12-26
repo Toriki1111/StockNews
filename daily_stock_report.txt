@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 27/12/2026 01:01:29
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
+| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
+| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
+| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
+| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
+| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
+| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
+| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
+| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
+| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
+| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
+| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
+| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
+| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.42 | +2.32% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+Here is your professional market analysis based on the provided data:
+
+* **Market Trend**: Capital is flowing overwhelmingly into safe
+----------------------------------------
+
 ### 📊 USA Market Update - 27/12/2026 00:01:31
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,32 +1028,3 @@ Here is your professional market analysis based on the latest data:
 | Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
 | Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
 | Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
-| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
-| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
-| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
-| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
-| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
-| Precious Metals | **SI=F** | $42.42 | +2.32% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is broadly rotating into defensive and growth sectors, evidenced by positive momentum across Military, Energy, Financials, and Big Tech, alongside strong safe-haven inflows into Precious Metals.
-2. **Key Tickers to Watch**: Silver futures (**SI=F**) show notable strength with a +2.32% surge, reflecting robust industrial and safe-haven demand, while **TSLA** represents the session's lone notable laggard down -0.13%.
-3. **Actionable Strategy**: Accumulate high-beta tech and precious metals on minor intraday dips, while maintaining tight stop-losses on lagging growth assets like Tesla until a clear reversal pattern emerges.
-----------------------------------------
-
-### 📊 USA Market Update - 25/12/2026 15:01:30
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
-| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
-| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
-| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
-| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
-| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
-| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
-| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
