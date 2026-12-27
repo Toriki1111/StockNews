@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 28/12/2026 01:01:26
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
+| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
+| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
+| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
+| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
+| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
+| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
+| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
+| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
+| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
+| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
+| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
+| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
+| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
+| Precious Metals | **GC=F** | $3,651.50 | +0.91% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.81 | +3.25% | Stable 🟢 |
+| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is broadly flowing into safe-haven and defensive sectors, with positive momentum across Military, Energy, Finance, and Precious Metals, while Tech shows minor consolidation led by TSLA.
+* **Key Tickers to Watch**: Silver futures (**SI=F**) surged by +3.25% to $42.81, indicating strong bullish momentum and heightened demand for precious metals. Meanwhile, **TSLA** ticked down -0.13% in a predominantly green tech landscape, signaling a potential short-term pullback to monitor for entry.
+* **Actionable Strategy**: Accumulate high-beta precious metals and strong financial tickers like **BAC**, while implementing tight stop-losses on lagging tech assets like **TSLA** until a clearer reversal signal appears.
+----------------------------------------
+
 ### 📊 USA Market Update - 28/12/2026 00:01:31
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -977,38 +1007,6 @@ Here is your professional market analysis based on the provided data:
 ----------------------------------------
 
 ### 📊 USA Market Update - 26/12/2026 16:01:31
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
-| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
-| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
-| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
-| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
-| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
-| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
-| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
-| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
-| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
-| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
-| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
-| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
-| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
-| Precious Metals | **SI=F** | $42.42 | +2.32% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-Here is your professional market analysis based on the provided data:
-
-* **Market Trend**: Capital is flowing broadly into safe-haven and defensive assets, evidenced by universal green across Precious Metals, Energy, and Military sectors alongside strong tech gains, while Tesla shows mild profit-taking.
-* **Key Tickers to Watch**: Silver (**SI=F**) is exhibiting strong upside momentum with a notable +2.32% surge, while Gold (**GC=F**) holds firm near all-time highs above $3,640, signaling robust inflation and safe-haven demand.
-* **Actionable Strategy**: Accumulate dips in leading mega-cap tech and precious metals while keeping a tight stop-loss on volatile consumer-facing tech like Tesla (**TSLA**) until a clearer reversal pattern emerges.
-----------------------------------------
-
-### 📊 USA Market Update - 26/12/2026 15:01:32
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
 | Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
