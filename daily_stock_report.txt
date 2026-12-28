@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 28/12/2026 23:01:39
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $626.61 | +0.29% | Stable 🟢 |
+| Military | **RTX** | $211.15 | -0.11% | Stable 🔴 |
+| Military | **NOC** | $582.26 | +0.00% | Stable 🟢 |
+| Energy | **XOM** | $160.69 | +0.33% | Stable 🟢 |
+| Energy | **CVX** | $211.51 | +0.85% | Stable 🟢 |
+| Energy | **COP** | $137.13 | +0.65% | Stable 🟢 |
+| Tech | **TSLA** | $382.57 | -2.78% | Stable 🔴 |
+| Tech | **AAPL** | $343.92 | -0.51% | Stable 🔴 |
+| Tech | **MSFT** | $463.43 | -0.69% | Stable 🔴 |
+| Tech | **GOOGL** | $288.26 | -1.59% | Stable 🔴 |
+| Tech | **NVDA** | $139.80 | -1.43% | Stable 🔴 |
+| Finance | **JPM** | $311.01 | -0.16% | Stable 🔴 |
+| Finance | **BAC** | $47.17 | -0.60% | Stable 🔴 |
+| Finance | **GS** | $816.15 | -0.37% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,602.70 | -1.21% | Stable 🔴 |
+| Precious Metals | **SI=F** | $41.95 | -1.12% | Stable 🔴 |
+| Precious Metals | **GOLD** | $38.16 | -0.88% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating out of growth sectors—specifically Tech and Precious Metals, which face broad selling pressure—and seeking relative safety in defensive Energy and select Military assets.
+2. **Key Tickers to Watch**: TSLA (-2.78%) warrants close attention following a sharp intraday drop, signaling potential short-term oversold conditions, while CVX (+0.85%) shows relative strength leading the resilient Energy sector.
+3. **Actionable Strategy**: Exercise patience and wait for stabilization in large-cap Tech before deploying fresh capital, while selectively accumulating dividend-yielding Energy leaders like CVX to hedge against near-term equity volatility.
+----------------------------------------
+
 ### 📊 USA Market Update - 28/12/2026 22:01:38
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ Here is your professional market analysis based on the provided data:
 * **Market Trend**: Capital is flowing heavily into defensive and cyclical safe havens, led by broad-based gains across Military, Energy, Finance, and Precious Metals, while the Tech sector shows mild hesitation, led by Tesla.
 * **Key Tickers to Watch**: Silver futures (**SI=F**) stand out with a strong +3.25% surge, signaling robust momentum in precious metals, alongside Microsoft (**MSFT**), which leads mega-cap tech with a solid +1.40% gain.
 * **Actionable Strategy**: Accumulate positions in high-performing commodities and defensive tech leaders, while maintaining a tight stop-loss on lagging assets like Tesla (**TSLA**) until a confirmed reversal pattern emerges.
-----------------------------------------
-
-### 📊 USA Market Update - 27/12/2026 13:01:27
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
-| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
-| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
-| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
-| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
-| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
-| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
-| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
-| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
-| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
-| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
-| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
-| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
-| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,646.70 | +0.78% | Stable 🟢 |
-| Precious Metals | **SI=F** | $42.75 | +3.12% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-* **Market Trend**: Capital is broadly flowing into defensive and growth sectors alike, led by strong, synchronized gains across Precious Metals, Technology, and Military equities. 
-* **Key Tickers to Watch**: Watch Silver (**SI=F**, +3.12%) for continued momentum following a sharp price surge, alongside **TSLA** (-0.13%) as the lone negative outlier in tech warranting consolidation watch.
-* **Actionable Strategy**: Accumulate high-beta tech leaders on minor pullbacks while locking in partial profits on precious metals following their aggressive rally.
