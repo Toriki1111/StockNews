@@ -1,3 +1,31 @@
+### 📊 USA Market Update - 30/12/2026 01:01:35
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $626.12 | +0.40% | Stable 🟢 |
+| Military | **RTX** | $208.77 | -0.70% | Stable 🔴 |
+| Military | **NOC** | $582.50 | +0.39% | Stable 🟢 |
+| Energy | **XOM** | $163.16 | +1.09% | Stable 🟢 |
+| Energy | **CVX** | $215.12 | +0.90% | Stable 🟢 |
+| Energy | **COP** | $139.62 | +1.45% | Stable 🟢 |
+| Tech | **TSLA** | $385.08 | -0.19% | Stable 🔴 |
+| Tech | **AAPL** | $342.62 | -0.33% | Stable 🔴 |
+| Tech | **MSFT** | $460.08 | -0.79% | Stable 🔴 |
+| Tech | **GOOGL** | $286.25 | -1.35% | Stable 🔴 |
+| Tech | **NVDA** | $140.23 | -1.14% | Stable 🔴 |
+| Finance | **JPM** | $311.23 | -0.06% | Stable 🔴 |
+| Finance | **BAC** | $47.21 | -0.05% | Stable 🔴 |
+| Finance | **GS** | $815.55 | -0.22% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,561.90 | -1.14% | Stable 🔴 |
+| Precious Metals | **SI=F** | $41.43 | -0.30% | Stable 🔴 |
+| Precious Metals | **GOLD** | $37.45 | -1.73% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+1
+----------------------------------------
+
 ### 📊 USA Market Update - 30/12/2026 00:01:45
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1026,3 @@ As a professional International Financial Advisor, here is the concise market an
 ----------------------------------------
 
 ### 📊 USA Market Update - 28/12/2026 15:01:28
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
-| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
-| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
-| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
-| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
-| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
-| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
-| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
-| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
-| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
-| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
-| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
-| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
-| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,604.00 | -1.17% | Stable 🔴 |
-| Precious Metals | **SI=F** | $41.74 | -1.60% | Stable 🔴 |
-| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is broadly rotating into equities across major sectors like Technology, Finance, Energy, and Defense, while institutional funds are trimming positions in precious metals.
-2. **Key Tickers to Watch**: Watch Microsoft (MSFT) following its strong +1.40% upward momentum, and monitor Silver (SI=F), which is experiencing a notable -1.60% pullback.
-3. **Actionable Strategy**: Accumulate leading mega-cap tech stocks on minor dips while maintaining tight stop-losses on precious metal holdings due to ongoing short-term weakness.
-----------------------------------------
-
-### 📊 USA Market Update - 28/12/2026 14:01:31
