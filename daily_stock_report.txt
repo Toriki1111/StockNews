@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 30/12/2026 00:01:45
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $627.10 | +0.56% | Stable 🟢 |
+| Military | **RTX** | $209.26 | -0.47% | Stable 🔴 |
+| Military | **NOC** | $582.66 | +0.41% | Stable 🟢 |
+| Energy | **XOM** | $162.75 | +0.84% | Stable 🟢 |
+| Energy | **CVX** | $214.62 | +0.66% | Stable 🟢 |
+| Energy | **COP** | $139.20 | +1.14% | Stable 🟢 |
+| Tech | **TSLA** | $385.33 | -0.13% | Stable 🔴 |
+| Tech | **AAPL** | $343.41 | -0.10% | Stable 🔴 |
+| Tech | **MSFT** | $461.26 | -0.53% | Stable 🔴 |
+| Tech | **GOOGL** | $286.52 | -1.26% | Stable 🔴 |
+| Tech | **NVDA** | $140.46 | -0.98% | Stable 🔴 |
+| Finance | **JPM** | $311.26 | -0.05% | Stable 🔴 |
+| Finance | **BAC** | $47.21 | -0.04% | Stable 🔴 |
+| Finance | **GS** | $815.51 | -0.23% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,569.20 | -0.94% | Stable 🔴 |
+| Precious Metals | **SI=F** | $41.67 | +0.27% | Stable 🟢 |
+| Precious Metals | **GOLD** | $37.56 | -1.43% | Stable 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating into defensive and commodity sectors—specifically Energy (+0.66% to +1.14%) and select Military stocks—while experiencing steady outflows from Mega-Cap Tech and Precious Metals.
+2. **Key Tickers to Watch**: ConocoPhillips (COP, +1.14%) shows strong upside momentum amid energy strength, whereas Alphabet (GOOGL, -1.26%) is facing notable downward pressure, signaling weakness in large-cap growth.
+3. **Actionable Strategy**: Accumulate strong-performing Energy assets on minor pullbacks while adopting a wait-and-watch approach for Tech until downside volatility stabilizes.
+----------------------------------------
+
 ### 📊 USA Market Update - 29/12/2026 23:01:37
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,33 +1028,3 @@ As a professional International Financial Advisor, here is the concise market an
 ----------------------------------------
 
 ### 📊 USA Market Update - 28/12/2026 14:01:31
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $624.79 | +0.68% | Stable 🟢 |
-| Military | **RTX** | $211.38 | +0.95% | Stable 🟢 |
-| Military | **NOC** | $582.24 | +0.63% | Stable 🟢 |
-| Energy | **XOM** | $160.16 | +0.62% | Stable 🟢 |
-| Energy | **CVX** | $209.73 | +0.59% | Stable 🟢 |
-| Energy | **COP** | $136.24 | +0.64% | Stable 🟢 |
-| Tech | **TSLA** | $393.52 | -0.13% | Stable 🔴 |
-| Tech | **AAPL** | $345.67 | +0.95% | Stable 🟢 |
-| Tech | **MSFT** | $466.63 | +1.40% | Stable 🟢 |
-| Tech | **GOOGL** | $292.91 | +1.21% | Stable 🟢 |
-| Tech | **NVDA** | $141.83 | +0.72% | Stable 🟢 |
-| Finance | **JPM** | $311.50 | +0.81% | Stable 🟢 |
-| Finance | **BAC** | $47.45 | +1.19% | Stable 🟢 |
-| Finance | **GS** | $819.19 | +0.44% | Stable 🟢 |
-| Precious Metals | **GC=F** | $3,620.00 | -0.73% | Stable 🔴 |
-| Precious Metals | **SI=F** | $42.24 | -0.43% | Stable 🔴 |
-| Precious Metals | **GOLD** | $38.50 | +1.53% | Stable 🟢 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is broadly rotating into equities, with technology (led by MSFT and GOOGL) and defense sectors showing strong positive momentum, while safe-haven precious metals experience minor profit-taking.
-2. **Key Tickers to Watch**: MSFT (+1.40%) displays notable strength within large-cap tech, whereas TSLA (-0.13%) lags slightly, signaling potential consolidation near current resistance levels.
-3. **Actionable Strategy**: Accumulate quality large-cap tech and stable defense equities on minor dips, while maintaining a watchful stance on precious metals for a better entry point.
-----------------------------------------
-
-### 📊 USA Market Update - 28/12/2026 13:01:31
