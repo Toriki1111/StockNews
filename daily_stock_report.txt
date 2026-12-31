@@ -1,3 +1,35 @@
+### 📊 USA Market Update - 01/01/2027 03:01:40
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $628.26 | -0.95% | Stable 🔴 |
+| Military | **RTX** | $207.15 | -1.03% | Stable 🔴 |
+| Military | **NOC** | $584.79 | -0.50% | Stable 🔴 |
+| Energy | **XOM** | $162.88 | +0.66% | Stable 🟢 |
+| Energy | **CVX** | $214.72 | +0.75% | Stable 🟢 |
+| Energy | **COP** | $139.24 | +0.61% | Stable 🟢 |
+| Tech | **TSLA** | $388.90 | +0.35% | Stable 🟢 |
+| Tech | **AAPL** | $336.92 | -0.90% | Stable 🔴 |
+| Tech | **MSFT** | $456.32 | -1.27% | Stable 🔴 |
+| Tech | **GOOGL** | $280.62 | -0.51% | Stable 🔴 |
+| Tech | **NVDA** | $134.66 | -1.47% | Stable 🔴 |
+| Finance | **JPM** | $305.32 | -0.94% | Stable 🔴 |
+| Finance | **BAC** | $46.43 | -0.58% | Stable 🔴 |
+| Finance | **GS** | $796.74 | -0.81% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,590.30 | +1.60% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.65 | +5.90% | Stable 🟢 |
+| Precious Metals | **GOLD** | $34.56 | +0.14% | ✅ Oversale 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+As a professional International Financial Advisor, here is my concise market analysis:
+
+1. **Market Trend**: Capital is aggressively rotating out of equities—specifically tech, finance, and defense—and seeking safe haven in energy and precious metals.
+2. **Key Tickers to Watch**: Silver (**SI=F**) is surging with a notable +5.90% breakout, while **GOLD** is flagged in "Oversale" territory, signaling strong underlying accumulation in physical metals.
+3. **Actionable Strategy**: Take short-term profits on resilient energy positions, initiate defensive accumulation in precious metals, and adopt a wait-and-watch stance on bleeding tech equities until selling pressure subsides.
+----------------------------------------
+
 ### 📊 USA Market Update - 01/01/2027 02:01:36
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -983,36 +1015,6 @@ Here is your professional market analysis based on the December 31, 2026 data:
 ----------------------------------------
 
 ### 📊 USA Market Update - 30/12/2026 18:01:57
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $627.32 | +0.59% | Stable 🟢 |
-| Military | **RTX** | $208.96 | -0.61% | Stable 🔴 |
-| Military | **NOC** | $582.75 | +0.43% | Stable 🟢 |
-| Energy | **XOM** | $162.84 | +0.89% | Stable 🟢 |
-| Energy | **CVX** | $215.13 | +0.90% | Stable 🟢 |
-| Energy | **COP** | $139.56 | +1.40% | Stable 🟢 |
-| Tech | **TSLA** | $384.24 | -0.41% | Stable 🔴 |
-| Tech | **AAPL** | $343.40 | -0.10% | Stable 🔴 |
-| Tech | **MSFT** | $461.84 | -0.41% | Stable 🔴 |
-| Tech | **GOOGL** | $285.55 | -1.59% | Stable 🔴 |
-| Tech | **NVDA** | $140.11 | -1.23% | Stable 🔴 |
-| Finance | **JPM** | $311.19 | -0.07% | Stable 🔴 |
-| Finance | **BAC** | $47.19 | -0.08% | Stable 🔴 |
-| Finance | **GS** | $813.62 | -0.46% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,557.30 | -0.19% | Stable 🔴 |
-| Precious Metals | **SI=F** | $41.19 | +0.15% | Stable 🟢 |
-| Precious Metals | **GOLD** | $36.70 | -3.70% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-1. **Market Trend**: Capital is rotating out of Growth Tech and Financials, while defensive buying is strongly favoring the Energy sector.
-2. **Key Tickers to Watch**: GOOGL (-1.59%) and GOLD (-3.70%) are seeing notable downward pressure, signaling potential oversold conditions or profit-taking.
-3. **Actionable Strategy**: Accumulate relative strength in Energy leaders (like COP) while taking a wait-and-watch approach on beaten-down Tech until stabilization is confirmed.
-----------------------------------------
-
-### 📊 USA Market Update - 30/12/2026 17:01:32
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
 | Military | **LMT** | $627.32 | +0.59% | Stable 🟢 |
