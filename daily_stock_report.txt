@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 31/12/2026 07:01:36
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $634.31 | +1.11% | Stable 🟢 |
+| Military | **RTX** | $209.30 | +0.16% | Stable 🟢 |
+| Military | **NOC** | $587.76 | +0.86% | Stable 🟢 |
+| Energy | **XOM** | $161.81 | -0.63% | Stable 🔴 |
+| Energy | **CVX** | $213.12 | -0.93% | Stable 🔴 |
+| Energy | **COP** | $138.39 | -0.84% | Stable 🔴 |
+| Tech | **TSLA** | $387.54 | +0.86% | Stable 🟢 |
+| Tech | **AAPL** | $339.98 | -1.00% | Stable 🔴 |
+| Tech | **MSFT** | $462.17 | +0.07% | Stable 🟢 |
+| Tech | **GOOGL** | $282.05 | -1.23% | Stable 🔴 |
+| Tech | **NVDA** | $136.67 | -2.46% | Stable 🔴 |
+| Finance | **JPM** | $308.22 | -0.95% | Stable 🔴 |
+| Finance | **BAC** | $46.70 | -1.04% | Stable 🔴 |
+| Finance | **GS** | $803.22 | -1.28% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,534.50 | -0.83% | Stable 🔴 |
+| Precious Metals | **SI=F** | $40.65 | -1.17% | Stable 🔴 |
+| Precious Metals | **GOLD** | $34.51 | -5.97% | ✅ Oversale 🔴 |
+
+
+---
+### AI Financial Advisor:
+
+* **Market Trend**: Capital is rotating defensively into the Military sector amid broad-based liquidations across Energy, Tech, Finance, and Precious Metals.
+* **Key Tickers to Watch**: **GOLD** is flashing a strong oversold signal with a steep 5.97% drop to $34.51, while **NVDA** leads the tech sell-off down 2.46% to $136.67. 
+* **Actionable Strategy**: Consider taking profits on outperforming Military holdings while looking to accumulate oversold safe-haven assets like GOLD for a near-term technical bounce.
+----------------------------------------
+
 ### 📊 USA Market Update - 31/12/2026 06:01:29
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1028,3 @@ Here
 | Sector | Ticker | Price (USD) | Change (%) | Status |
 | Military | **LMT** | $623.61 | -0.19% | Stable 🔴 |
 | Military | **RTX** | $210.25 | -0.53% | Stable 🔴 |
-| Military | **NOC** | $580.26 | -0.34% | Stable 🔴 |
-| Energy | **XOM** | $161.40 | +0.77% | Stable 🟢 |
-| Energy | **CVX** | $213.21 | +1.66% | Stable 🟢 |
-| Energy | **COP** | $137.63 | +1.02% | Stable 🟢 |
-| Tech | **TSLA** | $385.83 | -1.95% | Stable 🔴 |
-| Tech | **AAPL** | $343.76 | -0.55% | Stable 🔴 |
-| Tech | **MSFT** | $463.73 | -0.62% | Stable 🔴 |
-| Tech | **GOOGL** | $290.16 | -0.94% | Stable 🔴 |
-| Tech | **NVDA** | $141.85 | +0.01% | Stable 🟢 |
-| Finance | **JPM** | $311.42 | -0.03% | Stable 🔴 |
-| Finance | **BAC** | $47.23 | -0.46% | Stable 🔴 |
-| Finance | **GS** | $817.37 | -0.22% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,603.80 | +0.02% | Stable 🟢 |
-| Precious Metals | **SI=F** | $42.44 | +2.15% | Stable 🟢 |
-| Precious Metals | **GOLD** | $38.11 | -1.01% | Stable 🔴 |
-
-
----
-### AI Financial Advisor:
-
-* **Market Trend**: Capital is rotating out of underperforming Tech and Financial equities while defensive flows concentrate heavily in the Energy sector and Precious Metals.
-* **Key Tickers to Watch**: Silver futures (**SI=F**) show strong momentum with a +2.15% surge, whereas **TSLA** faces selling pressure, dropping -1.95% amidst broad tech weakness.
-* **Actionable Strategy**: Accumulate positions in Energy leaders like **CVX** and Precious Metals while initiating short-term defensive stop-losses on lagging Tech assets.
-----------------------------------------
-
-### 📊 USA Market Update - 29/12/2026 20:01:38
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $623.61 | -0.19% | Stable 🔴 |
-| Military | **RTX** | $210.25 | -0.53% | Stable 🔴 |
-| Military | **NOC** | $580.26 | -0.34% | Stable 🔴 |
-| Energy | **XOM** | $161.40 | +0.77% | Stable 🟢 |
