@@ -1,3 +1,33 @@
+### 📊 USA Market Update - 02/01/2027 04:01:28
+
+| Sector | Ticker | Price (USD) | Change (%) | Status |
+| Military | **LMT** | $628.87 | -0.86% | Stable 🔴 |
+| Military | **RTX** | $207.66 | -0.78% | Stable 🔴 |
+| Military | **NOC** | $586.22 | -0.26% | Stable 🔴 |
+| Energy | **XOM** | $163.73 | +1.19% | Stable 🟢 |
+| Energy | **CVX** | $215.87 | +1.29% | Stable 🟢 |
+| Energy | **COP** | $139.42 | +0.74% | Stable 🟢 |
+| Tech | **TSLA** | $389.99 | +0.63% | Stable 🟢 |
+| Tech | **AAPL** | $337.33 | -0.78% | Stable 🔴 |
+| Tech | **MSFT** | $457.31 | -1.05% | Stable 🔴 |
+| Tech | **GOOGL** | $281.25 | -0.28% | Stable 🔴 |
+| Tech | **NVDA** | $134.85 | -1.33% | Stable 🔴 |
+| Finance | **JPM** | $305.29 | -0.95% | Stable 🔴 |
+| Finance | **BAC** | $46.49 | -0.45% | Stable 🔴 |
+| Finance | **GS** | $797.02 | -0.77% | Stable 🔴 |
+| Precious Metals | **GC=F** | $3,596.70 | +1.79% | Stable 🟢 |
+| Precious Metals | **SI=F** | $42.44 | +5.38% | Stable 🟢 |
+| Precious Metals | **GOLD** | $34.54 | +0.09% | ✅ Oversale 🟢 |
+
+
+---
+### AI Financial Advisor:
+
+1. **Market Trend**: Capital is rotating out of equities and mega-cap tech into safe-haven assets, evidenced by strong rallies in Precious Metals and Energy while Military, Finance, and Tech sectors face broad selling pressure.
+2. **Key Tickers to Watch**: Silver (**SI=F**) is showing extreme bullish momentum with a sharp +5.38% surge, while **GOLD** is flagged as a key buy opportunity following a confirmed oversale status.
+3. **Actionable Strategy**: Accumulate precious metals on minor pullbacks to hedge against ongoing market volatility, while adopting a defensive wait-and-watch approach for the broader tech and financial sectors.
+----------------------------------------
+
 ### 📊 USA Market Update - 02/01/2027 03:01:27
 
 | Sector | Ticker | Price (USD) | Change (%) | Status |
@@ -998,35 +1028,3 @@ Here is your professional financial advisory report based on the 31/12/2026 mark
 | Finance | **GS** | $803.22 | -1.28% | Stable 🔴 |
 | Precious Metals | **GC=F** | $3,563.60 | +0.85% | Stable 🟢 |
 | Precious Metals | **SI=F** | $42.22 | +4.82% | Stable 🟢 |
-| Precious Metals | **GOLD** | $34.51 | -5.97% | ✅ Oversale 🔴 |
-
-
----
-### AI Financial Advisor:
-
-* **Market Trend**: Capital is rotating out of traditional growth tech, energy, and financials into safe-haven assets, while defense and precious metals attract steady inflows.
-* **Key Tickers to Watch**: **SI=F** surged 4.82% amid strong momentum in silver, while **GOLD** triggered an oversold signal with a sharp 5.97% drop.
-* **Actionable Strategy**: Accumulate oversold precious metals on weakness while maintaining defensive positioning in aerospace and defense tickers like LMT.
-----------------------------------------
-
-### 📊 USA Market Update - 31/12/2026 18:01:33
-
-| Sector | Ticker | Price (USD) | Change (%) | Status |
-| Military | **LMT** | $634.31 | +1.11% | Stable 🟢 |
-| Military | **RTX** | $209.30 | +0.16% | Stable 🟢 |
-| Military | **NOC** | $587.76 | +0.86% | Stable 🟢 |
-| Energy | **XOM** | $161.81 | -0.63% | Stable 🔴 |
-| Energy | **CVX** | $213.12 | -0.93% | Stable 🔴 |
-| Energy | **COP** | $138.39 | -0.84% | Stable 🔴 |
-| Tech | **TSLA** | $387.54 | +0.86% | Stable 🟢 |
-| Tech | **AAPL** | $339.98 | -1.00% | Stable 🔴 |
-| Tech | **MSFT** | $462.17 | +0.07% | Stable 🟢 |
-| Tech | **GOOGL** | $282.05 | -1.23% | Stable 🔴 |
-| Tech | **NVDA** | $136.67 | -2.46% | Stable 🔴 |
-| Finance | **JPM** | $308.22 | -0.95% | Stable 🔴 |
-| Finance | **BAC** | $46.70 | -1.04% | Stable 🔴 |
-| Finance | **GS** | $803.22 | -1.28% | Stable 🔴 |
-| Precious Metals | **GC=F** | $3,574.90 | +1.17% | Stable 🟢 |
-| Precious Metals | **SI=F** | $42.53 | +5.60% | Stable 🟢 |
-| Precious Metals | **GOLD** | $34.51 | -5.97% | ✅ Oversale 🔴 |
-
